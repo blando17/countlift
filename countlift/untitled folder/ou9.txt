@@ -1,0 +1,1693 @@
+
+------------------------ FREQUENT ITEMSETS:
+Item: ('"Indonesia', 'Holiday"'), Support = 0.004
+Item: ('VFR"', 'Air', '"Greece'), Support = 0.004
+Item: ('"Hungary', 'Business"'), Support = 0.004
+Item: ('"Finland', 'Air', '4-7  nights'), Support = 0.004
+Item: ('4-7  nights', '"Argentina'), Support = 0.004
+Item: ('4-7  nights', '"Nigeria'), Support = 0.004
+Item: ('"Other Africa', 'Business"'), Support = 0.004
+Item: ('"Other Africa', 'Air', '8-14 nights'), Support = 0.004
+Item: ('"Japan', 'VFR"', 'Air'), Support = 0.004
+Item: ('8-14 nights', '"Switzerland'), Support = 0.004
+Item: ('Air', 'Business"', '"Hong Kong'), Support = 0.004
+Item: ('1-3  nights', '"Belgium', 'Air'), Support = 0.004
+Item: ('1-3  nights', 'Sea', '"Netherlands'), Support = 0.004
+Item: ('"USA', 'Tunnel', 'Holiday"'), Support = 0.004
+Item: ('1-3  nights', 'Sea', '"France'), Support = 0.004
+Item: ('15+  nights', 'VFR"', 'Sea'), Support = 0.004
+Item: ('15+  nights', 'Tunnel', 'Holiday"'), Support = 0.004
+Item: ('"Serbia',), Support = 0.004
+Item: ('VFR"', '"Greece'), Support = 0.004
+Item: ('"Finland', 'Holiday"'), Support = 0.004
+Item: ('VFR"', '"Other Middle East'), Support = 0.004
+Item: ('VFR"', '"Denmark'), Support = 0.004
+Item: ('"Other Western Europe', 'Holiday"'), Support = 0.004
+Item: ('"Other Africa', '8-14 nights'), Support = 0.004
+Item: ('"Other Africa', 'Air', '4-7  nights'), Support = 0.004
+Item: ('4-7  nights', '"Other Asia'), Support = 0.004
+Item: ('Business"', '"Singapore'), Support = 0.004
+Item: ('1-3  nights', 'Air', '"Singapore'), Support = 0.004
+Item: ('"Japan', 'Air', '4-7  nights'), Support = 0.004
+Item: ('Business"', '"Hong Kong'), Support = 0.004
+Item: ('15+  nights', '"United Arab Emirates'), Support = 0.004
+Item: ('Air', 'Business"', '"China'), Support = 0.004
+Item: ('Air', '4-7  nights', '"Brazil'), Support = 0.004
+Item: ('15+  nights', '"Italy'), Support = 0.004
+Item: ('"Canada', 'Air', 'Business"'), Support = 0.004
+Item: ('1-3  nights', 'Miscellaneous"', 'Sea'), Support = 0.004
+Item: ('Air', '"Qatar', 'Holiday"'), Support = 0.004
+Item: ('1-3  nights', 'Air', '"Greece'), Support = 0.004
+Item: ('1-3  nights', '"Turkey'), Support = 0.004
+Item: ('"Hungary', '4-7  nights'), Support = 0.004
+Item: ('"Finland', '4-7  nights'), Support = 0.004
+Item: ('"Other Middle East', '4-7  nights'), Support = 0.004
+Item: ('"Norway', 'Holiday"'), Support = 0.004
+Item: ('"Portugal', 'Holiday"'), Support = 0.004
+Item: ('1-3  nights', '"Nigeria'), Support = 0.004
+Item: ('Air', '4-7  nights', '"Israel'), Support = 0.004
+Item: ('"Sweden', 'Holiday"'), Support = 0.004
+Item: ('1-3  nights', '"Other Asia'), Support = 0.004
+Item: ('8-14 nights', '"Other Asia'), Support = 0.004
+Item: ('VFR"', 'Air', '"Other Asia'), Support = 0.004
+Item: ('"South Africa', 'Air', '4-7  nights'), Support = 0.004
+Item: ('Air', '4-7  nights', '"Malaysia'), Support = 0.004
+Item: ('VFR"', '"Japan'), Support = 0.004
+Item: ('Air', '"Other Central & South America', 'Holiday"'), Support = 0.004
+Item: ('Air', '"Switzerland', 'Holiday"'), Support = 0.004
+Item: ('"United Arab Emirates', 'Air', '8-14 nights'), Support = 0.004
+Item: ('VFR"', '"Brazil'), Support = 0.004
+Item: ('"Canada', 'Air', '8-14 nights'), Support = 0.004
+Item: ('15+  nights', '"Spain', 'Air'), Support = 0.004
+Item: ('"Germany', 'Air', '8-14 nights'), Support = 0.004
+Item: ('1-3  nights', '"USA', 'Tunnel'), Support = 0.004
+Item: ('15+  nights', 'VFR"', 'Tunnel'), Support = 0.004
+Item: ('1-3  nights', 'Air', '"Hungary'), Support = 0.004
+Item: ('Business"', '"Portugal'), Support = 0.004
+Item: ('VFR"', '"Other Asia'), Support = 0.004
+Item: ('VFR"', 'Air', '"Singapore'), Support = 0.004
+Item: ('8-14 nights', '"Malaysia'), Support = 0.004
+Item: ('15+  nights', '"New Zealand'), Support = 0.004
+Item: ('VFR"', 'Air', '"Switzerland'), Support = 0.004
+Item: ('"Other Eastern Europe', 'Air', 'Holiday"'), Support = 0.004
+Item: ('1-3  nights', 'Air', '"Brazil'), Support = 0.004
+Item: ('1-3  nights', '"Luxembourg'), Support = 0.004
+Item: ('1-3  nights', '"Greece'), Support = 0.004
+Item: ('Air', '"Mexico', 'Holiday"'), Support = 0.004
+Item: ('"Russia', '4-7  nights'), Support = 0.004
+Item: ('VFR"', 'Air', '"Israel'), Support = 0.004
+Item: ('VFR"', 'Air', '"Saudi Arabia'), Support = 0.004
+Item: ('"Saudi Arabia', 'Air', '4-7  nights'), Support = 0.004
+Item: ('VFR"', 'Air', '"Malaysia'), Support = 0.004
+Item: ('4-7  nights', '"New Zealand'), Support = 0.004
+Item: ('Air', '"New Zealand', 'Holiday"'), Support = 0.004
+Item: ('Air', '8-14 nights', '"Hong Kong'), Support = 0.004
+Item: ('15+  nights', 'Air', '"China'), Support = 0.004
+Item: ('1-3  nights', '"Bulgaria'), Support = 0.004
+Item: ('Air', '4-7  nights', '"Austria'), Support = 0.004
+Item: ('4-7  nights', '"Portugal'), Support = 0.004
+Item: ('"Russia', 'Air', 'Holiday"'), Support = 0.004
+Item: ('4-7  nights', '"South Korea'), Support = 0.004
+Item: ('Air', '"Nigeria', 'Holiday"'), Support = 0.004
+Item: ('Air', '"Israel', 'Holiday"'), Support = 0.004
+Item: ('"Other Africa', '4-7  nights'), Support = 0.004
+Item: ('"South Africa', '4-7  nights'), Support = 0.004
+Item: ('1-3  nights', 'Air', '"South Africa'), Support = 0.004
+Item: ('VFR"', '"Singapore'), Support = 0.004
+Item: ('"Japan', '1-3  nights', 'Air'), Support = 0.004
+Item: ('VFR"', 'Air', '"New Zealand'), Support = 0.004
+Item: ('Air', '4-7  nights', '"Switzerland'), Support = 0.004
+Item: ('Air', '4-7  nights', '"Hong Kong'), Support = 0.004
+Item: ('"United Arab Emirates', '8-14 nights'), Support = 0.004
+Item: ('"United Arab Emirates', 'Air', 'Business"'), Support = 0.004
+Item: ('"Other Eastern Europe', 'Air', '4-7  nights'), Support = 0.004
+Item: ('1-3  nights', 'Air', '"China'), Support = 0.004
+Item: ('8-14 nights', '"Brazil'), Support = 0.004
+Item: ('Air', '"Italy', 'Holiday"'), Support = 0.004
+Item: ('"Poland', 'Sea'), Support = 0.004
+Item: ('"Canada', 'Air', '4-7  nights'), Support = 0.004
+Item: ('"Australia', 'Air', '8-14 nights'), Support = 0.004
+Item: ('VFR"', 'Sea', '"France'), Support = 0.004
+Item: ('"Chile', 'Holiday"'), Support = 0.004
+Item: ('Air', '4-7  nights', '"Denmark'), Support = 0.004
+Item: ('1-3  nights', '"Argentina'), Support = 0.004
+Item: ('VFR"', 'Air', '"Portugal'), Support = 0.004
+Item: ('"Other Western Europe', 'Air', '4-7  nights'), Support = 0.004
+Item: ('"Russia', '1-3  nights', 'Air'), Support = 0.004
+Item: ('"Sweden', 'VFR"', 'Air'), Support = 0.004
+Item: ('VFR"', '"Saudi Arabia'), Support = 0.004
+Item: ('4-7  nights', '"Singapore'), Support = 0.004
+Item: ('"Japan', 'Air', 'Holiday"'), Support = 0.004
+Item: ('1-3  nights', 'Air', '"Other Central & South America'), Support = 0.004
+Item: ('Business"', '"China'), Support = 0.004
+Item: ('Air', '4-7  nights', '"China'), Support = 0.004
+Item: ('8-14 nights', '"Italy'), Support = 0.004
+Item: ('"Australia', 'Air', '4-7  nights'), Support = 0.004
+Item: ('8-14 nights', '"Netherlands'), Support = 0.004
+Item: ('1-3  nights', 'Tunnel', '"Netherlands'), Support = 0.004
+Item: ('Study"', '"USA'), Support = 0.004
+Item: ('Air', '"France', 'Holiday"'), Support = 0.004
+Item: ('4-7  nights', 'Tunnel', '"France'), Support = 0.004
+Item: ('"Qatar', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Austria'), Support = 0.005
+Item: ('4-7  nights', '"Czech Republic'), Support = 0.005
+Item: ('"Norway', 'Air', '4-7  nights'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Portugal'), Support = 0.005
+Item: ('VFR"', 'Air', '"Other Western Europe'), Support = 0.005
+Item: ('Air', '"South Korea', 'Holiday"'), Support = 0.005
+Item: ('"Other Africa', 'Holiday"'), Support = 0.005
+Item: ('"Saudi Arabia', '4-7  nights'), Support = 0.005
+Item: ('"Japan', 'Air', 'Business"'), Support = 0.005
+Item: ('VFR"', 'Air', '"Other Central & South America'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Hong Kong'), Support = 0.005
+Item: ('VFR"', 'Air', '"Romania'), Support = 0.005
+Item: ('VFR"', 'Air', '"China'), Support = 0.005
+Item: ('VFR"', 'Air', '"Irish Republic'), Support = 0.005
+Item: ('Air', '8-14 nights', '"India'), Support = 0.005
+Item: ('15+  nights', '"Australia', 'Air'), Support = 0.005
+Item: ('"Germany', 'Miscellaneous"'), Support = 0.005
+Item: ('"Germany', 'Air', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Czech Republic'), Support = 0.005
+Item: ('"Other Western Europe', '4-7  nights'), Support = 0.005
+Item: ('"Nigeria', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Israel'), Support = 0.005
+Item: ('"Sweden', 'Air', '4-7  nights'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Romania'), Support = 0.005
+Item: ('15+  nights', '"China'), Support = 0.005
+Item: ('"Irish Republic', 'Holiday"'), Support = 0.005
+Item: ('"Canada', 'Business"'), Support = 0.005
+Item: ('15+  nights', '"Spain'), Support = 0.005
+Item: ('Air', '4-7  nights', '"Netherlands'), Support = 0.005
+Item: ('"Germany', 'Air', 'Business"'), Support = 0.005
+Item: ('VFR"', 'Air', '"France'), Support = 0.005
+Item: ('VFR"', 'Tunnel', '"France'), Support = 0.005
+Item: ('"Finland', '1-3  nights', 'Air'), Support = 0.005
+Item: ('"Kuwait', 'Air', 'Holiday"'), Support = 0.005
+Item: ('"Austria', 'Holiday"'), Support = 0.005
+Item: ('Air', '"Argentina', 'Holiday"'), Support = 0.005
+Item: ('"Norway', '4-7  nights'), Support = 0.005
+Item: ('VFR"', 'Air', '"Nigeria'), Support = 0.005
+Item: ('"Israel', '4-7  nights'), Support = 0.005
+Item: ('"Other Africa', 'VFR"', 'Air'), Support = 0.005
+Item: ('"South Africa', 'Air', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', '"Singapore'), Support = 0.005
+Item: ('"Japan', 'Business"'), Support = 0.005
+Item: ('"United Arab Emirates', 'Business"'), Support = 0.005
+Item: ('VFR"', 'Air', '"Other Eastern Europe'), Support = 0.005
+Item: ('Air', '4-7  nights', '"Irish Republic'), Support = 0.005
+Item: ('VFR"', '"Poland', 'Air'), Support = 0.005
+Item: ('Miscellaneous"', 'Air', '"USA'), Support = 0.005
+Item: ('Air', '4-7  nights', '"France'), Support = 0.005
+Item: ('Business"', '"Czech Republic'), Support = 0.005
+Item: ('VFR"', '"Nigeria'), Support = 0.005
+Item: ('"Saudi Arabia', 'Air', 'Holiday"'), Support = 0.005
+Item: ('Air', '"Malaysia', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', '"New Zealand'), Support = 0.005
+Item: ('"United Arab Emirates', 'Air', '4-7  nights'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"United Arab Emirates'), Support = 0.005
+Item: ('"Other Eastern Europe', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Other Eastern Europe'), Support = 0.005
+Item: ('"Romania', 'Sea'), Support = 0.005
+Item: ('VFR"', '"China'), Support = 0.005
+Item: ('"Belgium', 'Business"'), Support = 0.005
+Item: ('"Spain', 'Air', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"India'), Support = 0.005
+Item: ('VFR"', 'Air', '"Germany'), Support = 0.005
+Item: ('"Finland', '1-3  nights'), Support = 0.005
+Item: ('4-7  nights', '"Austria'), Support = 0.005
+Item: ('VFR"', '"Portugal'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Other Western Europe'), Support = 0.005
+Item: ('"Russia', '1-3  nights'), Support = 0.005
+Item: ('"Sweden', '4-7  nights'), Support = 0.005
+Item: ('"Other Africa', 'VFR"'), Support = 0.005
+Item: ('1-3  nights', '"South Africa'), Support = 0.005
+Item: ('Air', '"Singapore', 'Holiday"'), Support = 0.005
+Item: ('4-7  nights', '"Malaysia'), Support = 0.005
+Item: ('8-14 nights', '"Hong Kong'), Support = 0.005
+Item: ('VFR"', 'Air', '"Hong Kong'), Support = 0.005
+Item: ('Air', '"Hong Kong', 'Holiday"'), Support = 0.005
+Item: ('Air', '8-14 nights', '"China'), Support = 0.005
+Item: ('Business"', '"Irish Republic'), Support = 0.005
+Item: ('8-14 nights', '"India'), Support = 0.005
+Item: ('Air', '4-7  nights', '"India'), Support = 0.005
+Item: ('Air', '"India', 'Holiday"'), Support = 0.005
+Item: ('"Australia', 'Air', 'Business"'), Support = 0.005
+Item: ('4-7  nights', '"Denmark'), Support = 0.005
+Item: ('"Russia', 'Holiday"'), Support = 0.005
+Item: ('Air', '"Other Asia', 'Holiday"'), Support = 0.005
+Item: ('VFR"', 'Air', '"South Africa'), Support = 0.005
+Item: ('1-3  nights', '"Malaysia'), Support = 0.005
+Item: ('VFR"', '"Malaysia'), Support = 0.005
+Item: ('Air', '"Brazil', 'Holiday"'), Support = 0.005
+Item: ('Air', '4-7  nights', '"Italy'), Support = 0.005
+Item: ('1-3  nights', '"Poland', 'Air'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Denmark'), Support = 0.005
+Item: ('VFR"', '"Other Western Europe'), Support = 0.005
+Item: ('VFR"', '"Israel'), Support = 0.005
+Item: ('"Sweden', 'VFR"'), Support = 0.005
+Item: ('"Japan', '4-7  nights'), Support = 0.005
+Item: ('VFR"', '"Other Central & South America'), Support = 0.005
+Item: ('4-7  nights', '"Other Central & South America'), Support = 0.005
+Item: ('4-7  nights', '"Hong Kong'), Support = 0.005
+Item: ('"China', 'Air', 'Holiday"'), Support = 0.005
+Item: ('Business"', '"Italy'), Support = 0.005
+Item: ('VFR"', 'Air', '"Italy'), Support = 0.005
+Item: ('1-3  nights', '"Belgium', 'Tunnel'), Support = 0.005
+Item: ('VFR"', '"Spain', 'Air'), Support = 0.005
+Item: ('VFR"', 'Air', '"India'), Support = 0.005
+Item: ('15+  nights', '"Germany'), Support = 0.005
+Item: ('1-3  nights', 'Miscellaneous"', 'Tunnel'), Support = 0.005
+Item: ('1-3  nights', '"Mexico'), Support = 0.005
+Item: ('1-3  nights', '"Austria'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Norway'), Support = 0.005
+Item: ('"Israel', 'Holiday"'), Support = 0.005
+Item: ('VFR"', '"South Africa'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Switzerland'), Support = 0.005
+Item: ('1-3  nights', '"Hong Kong'), Support = 0.005
+Item: ('VFR"', 'Air', '"United Arab Emirates'), Support = 0.005
+Item: ('1-3  nights', '"China'), Support = 0.005
+Item: ('8-14 nights', '"China'), Support = 0.005
+Item: ('VFR"', 'Air', '"Canada'), Support = 0.005
+Item: ('"Canada', 'Air', 'Holiday"'), Support = 0.005
+Item: ('"Germany', 'Air', '4-7  nights'), Support = 0.005
+Item: ('"Kuwait', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', '"Other Western Europe'), Support = 0.005
+Item: ('1-3  nights', '"Israel'), Support = 0.005
+Item: ('Air', '"United Arab Emirates', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Canada'), Support = 0.005
+Item: ('1-3  nights', '"Spain', 'Air'), Support = 0.005
+Item: ('Air', 'Business"', '"India'), Support = 0.005
+Item: ('15+  nights', 'Air', '"India'), Support = 0.005
+Item: ('"Australia', 'Sea'), Support = 0.005
+Item: ('VFR"', '"Australia', 'Air'), Support = 0.005
+Item: ('1-3  nights', '"Australia', 'Air'), Support = 0.005
+Item: ('"Australia', 'Air', 'Holiday"'), Support = 0.005
+Item: ('VFR"', 'Air', '"USA'), Support = 0.005
+Item: ('Air', 'Business"', '"USA'), Support = 0.005
+Item: ('Air', '"USA', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', 'Tunnel', '"France'), Support = 0.005
+Item: ('15+  nights', 'Sea', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', '"South Korea'), Support = 0.005
+Item: ('"Sweden', '1-3  nights', 'Air'), Support = 0.005
+Item: ('"South Africa', 'Holiday"'), Support = 0.005
+Item: ('VFR"', '"Hong Kong'), Support = 0.005
+Item: ('"Poland', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Netherlands'), Support = 0.005
+Item: ('Miscellaneous"', '"France'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"France'), Support = 0.005
+Item: ('"Taiwan', 'Holiday"'), Support = 0.005
+Item: ('1-3  nights', '"Denmark'), Support = 0.005
+Item: ('1-3  nights', '"Norway'), Support = 0.005
+Item: ('"Saudi Arabia', 'Holiday"'), Support = 0.005
+Item: ('VFR"', '"New Zealand'), Support = 0.005
+Item: ('VFR"', '"United Arab Emirates'), Support = 0.005
+Item: ('"United Arab Emirates', '4-7  nights'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Italy'), Support = 0.005
+Item: ('1-3  nights', 'Air', '"Germany'), Support = 0.005
+Item: ('VFR"', '"Switzerland'), Support = 0.005
+Item: ('1-3  nights', '"United Arab Emirates'), Support = 0.005
+Item: ('4-7  nights', '"China'), Support = 0.005
+Item: ('"Canada', '8-14 nights'), Support = 0.005
+Item: ('1-3  nights', '"Japan'), Support = 0.005
+Item: ('4-7  nights', '"Switzerland'), Support = 0.005
+Item: ('VFR"', '"Other Eastern Europe'), Support = 0.005
+Item: ('"Romania', '4-7  nights'), Support = 0.005
+Item: ('Miscellaneous"', 'Sea'), Support = 0.005
+Item: ('1-3  nights', '"Hungary'), Support = 0.006
+Item: ('"Sweden', '1-3  nights'), Support = 0.006
+Item: ('Sea', '"Irish Republic'), Support = 0.006
+Item: ('1-3  nights', 'Air', '"Irish Republic'), Support = 0.006
+Item: ('Business"', '"India'), Support = 0.006
+Item: ('1-3  nights', 'Air', '"USA'), Support = 0.006
+Item: ('"Romania', 'Holiday"'), Support = 0.006
+Item: ('VFR"', '"India'), Support = 0.006
+Item: ('15+  nights', '"India'), Support = 0.006
+Item: ('Sea', '"USA'), Support = 0.006
+Item: ('"Romania', 'Business"'), Support = 0.006
+Item: ('"Spain', 'Air', '4-7  nights'), Support = 0.006
+Item: ('Air', '"Iceland'), Support = 0.006
+Item: ('"Other Asia', 'Holiday"'), Support = 0.006
+Item: ('"Australia', 'Business"'), Support = 0.006
+Item: ('"Other Eastern Europe', '4-7  nights'), Support = 0.006
+Item: ('4-7  nights', '"Brazil'), Support = 0.006
+Item: ('"Italy', 'Holiday"'), Support = 0.006
+Item: ('VFR"', '"Italy'), Support = 0.006
+Item: ('"Iceland',), Support = 0.006
+Item: ('1-3  nights', '"Portugal'), Support = 0.006
+Item: ('"Switzerland', 'Holiday"'), Support = 0.006
+Item: ('"Belgium', 'Sea'), Support = 0.006
+Item: ('1-3  nights', '"Other Central & South America'), Support = 0.006
+Item: ('4-7  nights', '"Italy'), Support = 0.006
+Item: ('Miscellaneous"', '"USA'), Support = 0.006
+Item: ('15+  nights', 'Air', '"USA'), Support = 0.006
+Item: ('Air', '4-7  nights', '"USA'), Support = 0.006
+Item: ('VFR"', '8-14 nights', 'Sea'), Support = 0.006
+Item: ('1-3  nights', '"Czech Republic'), Support = 0.006
+Item: ('"Japan', 'Holiday"'), Support = 0.006
+Item: ('"Other Central & South America', 'Holiday"'), Support = 0.006
+Item: ('"United Arab Emirates', 'Holiday"'), Support = 0.006
+Item: ('"Spain', 'Holiday"'), Support = 0.006
+Item: ('VFR"', '"Spain'), Support = 0.006
+Item: ('Air', '"Chile'), Support = 0.006
+Item: ('1-3  nights', '"Switzerland'), Support = 0.006
+Item: ('"Hong Kong', 'Holiday"'), Support = 0.006
+Item: ('"Spain', 'Business"'), Support = 0.006
+Item: ('4-7  nights', '"India'), Support = 0.006
+Item: ('Air', '"Luxembourg'), Support = 0.006
+Item: ('"Singapore', 'Holiday"'), Support = 0.006
+Item: ('"Belgium', 'Air'), Support = 0.006
+Item: ('"Oman', 'Air'), Support = 0.006
+Item: ('VFR"', '"Canada'), Support = 0.006
+Item: ('Air', '8-14 nights', '"USA'), Support = 0.006
+Item: ('"Oman',), Support = 0.006
+Item: ('"China', 'Holiday"'), Support = 0.006
+Item: ('4-7  nights', '"Irish Republic'), Support = 0.006
+Item: ('"Canada', '4-7  nights'), Support = 0.006
+Item: ('Air', '4-7  nights', 'Study"'), Support = 0.006
+Item: ('"Malaysia', 'Holiday"'), Support = 0.006
+Item: ('"Other Eastern Europe', 'Business"'), Support = 0.007
+Item: ('1-3  nights', '"Brazil'), Support = 0.007
+Item: ('Air', '8-14 nights', 'Study"'), Support = 0.007
+Item: ('VFR"', '"Romania'), Support = 0.007
+Item: ('15+  nights', '"France'), Support = 0.007
+Item: ('1-3  nights', 'VFR"', 'Sea'), Support = 0.007
+Item: ('Air', '"Bahrain'), Support = 0.007
+Item: ('Business"', '4-7  nights', 'Tunnel'), Support = 0.007
+Item: ('"Bahrain',), Support = 0.007
+Item: ('Air', '"Other Southern Africa'), Support = 0.007
+Item: ('1-3  nights', '"Italy'), Support = 0.007
+Item: ('"Spain', '4-7  nights'), Support = 0.007
+Item: ('1-3  nights', '"India'), Support = 0.007
+Item: ('4-7  nights', 'Study"'), Support = 0.007
+Item: ('"Mexico', 'Holiday"'), Support = 0.007
+Item: ('"Poland', '4-7  nights'), Support = 0.007
+Item: ('VFR"', '"Poland'), Support = 0.007
+Item: ('15+  nights', '"Australia'), Support = 0.007
+Item: ('Business"', '"Netherlands'), Support = 0.007
+Item: ('"Other Southern Africa',), Support = 0.007
+Item: ('VFR"', '"Belgium'), Support = 0.007
+Item: ('"Australia', 'Tunnel'), Support = 0.007
+Item: ('"Australia', '8-14 nights'), Support = 0.007
+Item: ('Business"', '4-7  nights', 'Sea'), Support = 0.007
+Item: ('1-3  nights', '"Other Eastern Europe'), Support = 0.007
+Item: ('"Belgium', '4-7  nights'), Support = 0.007
+Item: ('8-14 nights', 'Study"'), Support = 0.007
+Item: ('"Germany', 'Tunnel'), Support = 0.007
+Item: ('8-14 nights', 'Sea', 'Holiday"'), Support = 0.007
+Item: ('Air', '"Egypt'), Support = 0.007
+Item: ('"Germany', '8-14 nights'), Support = 0.007
+Item: ('VFR"', '8-14 nights', 'Tunnel'), Support = 0.007
+Item: ('"Indonesia', 'Air'), Support = 0.008
+Item: ('"Poland', 'Business"'), Support = 0.008
+Item: ('1-3  nights', '"Canada'), Support = 0.008
+Item: ('"Luxembourg',), Support = 0.008
+Item: ('Miscellaneous"', 'Tunnel'), Support = 0.008
+Item: ('"Taiwan', 'Air'), Support = 0.008
+Item: ('VFR"', '"Irish Republic'), Support = 0.008
+Item: ('"Australia', '4-7  nights'), Support = 0.008
+Item: ('"Egypt',), Support = 0.008
+Item: ('"South Korea', 'Holiday"'), Support = 0.008
+Item: ('"New Zealand', 'Holiday"'), Support = 0.008
+Item: ('"Belgium', 'Holiday"'), Support = 0.008
+Item: ('"Chile',), Support = 0.008
+Item: ('"Indonesia',), Support = 0.008
+Item: ('"Argentina', 'Holiday"'), Support = 0.008
+Item: ('1-3  nights', '"Romania'), Support = 0.008
+Item: ('"India', 'Holiday"'), Support = 0.008
+Item: ('VFR"', '"Australia'), Support = 0.008
+Item: ('1-3  nights', '"Irish Republic'), Support = 0.008
+Item: ('1-3  nights', '"Spain'), Support = 0.008
+Item: ('"Bulgaria', 'Air'), Support = 0.008
+Item: ('"Germany', 'Business"'), Support = 0.008
+Item: ('1-3  nights', '"Poland'), Support = 0.008
+Item: ('15+  nights', '"USA'), Support = 0.008
+Item: ('Tunnel', '"Netherlands'), Support = 0.008
+Item: ('VFR"', '4-7  nights', 'Sea'), Support = 0.008
+Item: ('8-14 nights', '"France'), Support = 0.008
+Item: ('VFR"', '"USA'), Support = 0.009
+Item: ('Business"', '"France'), Support = 0.009
+Item: ('Business"', '"USA'), Support = 0.009
+Item: ('Air', '"Thailand'), Support = 0.009
+Item: ('1-3  nights', '"Australia'), Support = 0.009
+Item: ('"Hungary', 'Air'), Support = 0.009
+Item: ('Sea', '"Netherlands'), Support = 0.009
+Item: ('"Brazil', 'Holiday"'), Support = 0.009
+Item: ('"Kenya', 'Air'), Support = 0.009
+Item: ('"Canada', 'Holiday"'), Support = 0.009
+Item: ('"Thailand',), Support = 0.009
+Item: ('"Taiwan',), Support = 0.009
+Item: ('"Kenya',), Support = 0.009
+Item: ('8-14 nights', '"USA'), Support = 0.01
+Item: ('Air', '"Argentina'), Support = 0.01
+Item: ('VFR"', '"Netherlands'), Support = 0.01
+Item: ('8-14 nights', 'Tunnel', 'Holiday"'), Support = 0.01
+Item: ('"Netherlands', 'Holiday"'), Support = 0.01
+Item: ('VFR"', '4-7  nights', 'Tunnel'), Support = 0.01
+Item: ('Air', '"Mexico'), Support = 0.01
+Item: ('Air', '"Czech Republic'), Support = 0.01
+Item: ('Air', '"Qatar'), Support = 0.01
+Item: ('4-7  nights', '"Netherlands'), Support = 0.01
+Item: ('"Bulgaria',), Support = 0.011
+Item: ('Air', '"Pakistan'), Support = 0.011
+Item: ('"Germany', 'Sea'), Support = 0.011
+Item: ('Sea', '"France'), Support = 0.011
+Item: ('"Belgium', 'Tunnel'), Support = 0.011
+Item: ('VFR"', '"Germany'), Support = 0.011
+Item: ('"Pakistan',), Support = 0.011
+Item: ('Air', '"Greece'), Support = 0.011
+Item: ('4-7  nights', '"USA'), Support = 0.011
+Item: ('1-3  nights', 'VFR"', 'Tunnel'), Support = 0.011
+Item: ('Air', '"Turkey'), Support = 0.011
+Item: ('"USA', 'Tunnel'), Support = 0.011
+Item: ('"Germany', '4-7  nights'), Support = 0.011
+Item: ('"Qatar',), Support = 0.011
+Item: ('"Germany', 'Holiday"'), Support = 0.011
+Item: ('15+  nights', 'Sea'), Support = 0.011
+Item: ('"Greece',), Support = 0.011
+Item: ('Air', '"Austria'), Support = 0.012
+Item: ('Air', '"South Korea'), Support = 0.012
+Item: ('1-3  nights', '"USA'), Support = 0.012
+Item: ('15+  nights', 'Tunnel'), Support = 0.012
+Item: ('"Finland', 'Air'), Support = 0.012
+Item: ('"Other Middle East', 'Air'), Support = 0.012
+Item: ('Air', '"Denmark'), Support = 0.012
+Item: ('"Turkey',), Support = 0.012
+Item: ('"Hungary',), Support = 0.012
+Item: ('"France', 'Holiday"'), Support = 0.012
+Item: ('1-3  nights', '"Belgium'), Support = 0.012
+Item: ('"Finland',), Support = 0.012
+Item: ('"Kuwait', 'Air'), Support = 0.012
+Item: ('1-3  nights', '"Germany'), Support = 0.012
+Item: ('4-7  nights', '"France'), Support = 0.012
+Item: ('"Other Middle East',), Support = 0.012
+Item: ('Air', '"Portugal'), Support = 0.013
+Item: ('Air', '"New Zealand'), Support = 0.013
+Item: ('"USA', 'Holiday"'), Support = 0.013
+Item: ('15+  nights', 'Miscellaneous"', 'Air'), Support = 0.013
+Item: ('Air', '"Romania'), Support = 0.013
+Item: ('"Kuwait',), Support = 0.013
+Item: ('"Australia', 'Holiday"'), Support = 0.013
+Item: ('"Denmark',), Support = 0.013
+Item: ('"Mexico',), Support = 0.013
+Item: ('4-7  nights', 'Sea', 'Holiday"'), Support = 0.013
+Item: ('"Austria',), Support = 0.013
+Item: ('"Norway', 'Air'), Support = 0.013
+Item: ('"Czech Republic',), Support = 0.013
+Item: ('Miscellaneous"', 'Air', '8-14 nights'), Support = 0.013
+Item: ('"Argentina',), Support = 0.014
+Item: ('"Poland', 'Air'), Support = 0.014
+Item: ('VFR"', '"France'), Support = 0.014
+Item: ('"Norway',), Support = 0.014
+Item: ('1-3  nights', '"Netherlands'), Support = 0.014
+Item: ('Miscellaneous"', '8-14 nights'), Support = 0.014
+Item: ('Air', '"Israel'), Support = 0.014
+Item: ('Air', '"Netherlands'), Support = 0.014
+Item: ('"Other Western Europe', 'Air'), Support = 0.014
+Item: ('"Russia', 'Air'), Support = 0.014
+Item: ('Air', '"Malaysia'), Support = 0.014
+Item: ('15+  nights', 'Miscellaneous"'), Support = 0.014
+Item: ('1-3  nights', 'Business"', 'Tunnel'), Support = 0.014
+Item: ('Air', '"Switzerland'), Support = 0.014
+Item: ('1-3  nights', '"France'), Support = 0.014
+Item: ('Air', '"Other Central & South America'), Support = 0.014
+Item: ('"Sweden', 'Air'), Support = 0.014
+Item: ('"Other Africa', 'Air'), Support = 0.014
+Item: ('Air', '"Irish Republic'), Support = 0.015
+Item: ('Air', '"Singapore'), Support = 0.015
+Item: ('"Portugal',), Support = 0.015
+Item: ('"Other Western Europe',), Support = 0.015
+Item: ('Air', '"Nigeria'), Support = 0.015
+Item: ('Air', '"Other Asia'), Support = 0.015
+Item: ('"Other Eastern Europe', 'Air'), Support = 0.015
+Item: ('Tunnel', '"France'), Support = 0.015
+Item: ('8-14 nights', 'Sea'), Support = 0.015
+Item: ('"Saudi Arabia', 'Air'), Support = 0.015
+Item: ('1-3  nights', 'Business"', 'Sea'), Support = 0.015
+Item: ('"Russia',), Support = 0.015
+Item: ('"South Africa', 'Air'), Support = 0.015
+Item: ('"Japan', 'Air'), Support = 0.015
+Item: ('15+  nights', 'Air', 'Study"'), Support = 0.015
+Item: ('"South Korea',), Support = 0.015
+Item: ('"Nigeria',), Support = 0.015
+Item: ('"Israel',), Support = 0.015
+Item: ('"Sweden',), Support = 0.015
+Item: ('Air', '"Brazil'), Support = 0.015
+Item: ('"Other Africa',), Support = 0.016
+Item: ('"Saudi Arabia',), Support = 0.016
+Item: ('"Other Asia',), Support = 0.016
+Item: ('"South Africa',), Support = 0.016
+Item: ('Air', '"France'), Support = 0.016
+Item: ('"Singapore',), Support = 0.016
+Item: ('Air', '"Hong Kong'), Support = 0.016
+Item: ('"Malaysia',), Support = 0.017
+Item: ('"Canada', 'Air'), Support = 0.017
+Item: ('15+  nights', 'Study"'), Support = 0.017
+Item: ('1-3  nights', 'Sea', 'Holiday"'), Support = 0.017
+Item: ('"Japan',), Support = 0.017
+Item: ('"New Zealand',), Support = 0.017
+Item: ('"Other Central & South America',), Support = 0.017
+Item: ('Air', '"United Arab Emirates'), Support = 0.018
+Item: ('"Switzerland',), Support = 0.018
+Item: ('Air', '"Italy'), Support = 0.018
+Item: ('Air', '"China'), Support = 0.018
+Item: ('"Germany', 'Air'), Support = 0.018
+Item: ('"Spain', 'Air'), Support = 0.018
+Item: ('"Hong Kong',), Support = 0.018
+Item: ('"Australia', 'Air'), Support = 0.018
+Item: ('"United Arab Emirates',), Support = 0.019
+Item: ('"Other Eastern Europe',), Support = 0.019
+Item: ('Air', '"India'), Support = 0.019
+Item: ('8-14 nights', 'Tunnel'), Support = 0.02
+Item: ('"Romania',), Support = 0.02
+Item: ('"China',), Support = 0.02
+Item: ('"Brazil',), Support = 0.021
+Item: ('"Irish Republic',), Support = 0.021
+Item: ('15+  nights', 'Air', 'Business"'), Support = 0.021
+Item: ('"Italy',), Support = 0.021
+Item: ('1-3  nights', 'Tunnel', 'Holiday"'), Support = 0.022
+Item: ('"Poland',), Support = 0.022
+Item: ('4-7  nights', 'Tunnel', 'Holiday"'), Support = 0.022
+Item: ('"Belgium',), Support = 0.023
+Item: ('"Canada',), Support = 0.023
+Item: ('"Spain',), Support = 0.023
+Item: ('"India',), Support = 0.023
+Item: ('Miscellaneous"', 'Air', '4-7  nights'), Support = 0.023
+Item: ('15+  nights', 'Business"'), Support = 0.024
+Item: ('Air', '"USA'), Support = 0.024
+Item: ('Business"', 'Tunnel'), Support = 0.024
+Item: ('Business"', 'Sea'), Support = 0.025
+Item: ('VFR"', 'Sea'), Support = 0.025
+Item: ('Miscellaneous"', '4-7  nights'), Support = 0.026
+Item: ('4-7  nights', 'Sea'), Support = 0.029
+Item: ('Air', 'Study"'), Support = 0.031
+Item: ('"Australia',), Support = 0.031
+Item: ('"Netherlands',), Support = 0.031
+Item: ('VFR"', 'Tunnel'), Support = 0.033
+Item: ('Study"',), Support = 0.033
+Item: ('Air', 'Business"', '8-14 nights'), Support = 0.036
+Item: ('"Germany',), Support = 0.036
+Item: ('Business"', '8-14 nights'), Support = 0.039
+Item: ('"USA',), Support = 0.041
+Item: ('4-7  nights', 'Tunnel'), Support = 0.041
+Item: ('15+  nights', 'Air', 'Holiday"'), Support = 0.041
+Item: ('"France',), Support = 0.042
+Item: ('Sea', 'Holiday"'), Support = 0.042
+Item: ('1-3  nights', 'Sea'), Support = 0.043
+Item: ('15+  nights', 'Holiday"'), Support = 0.051
+Item: ('1-3  nights', 'Tunnel'), Support = 0.052
+Item: ('15+  nights', 'VFR"', 'Air'), Support = 0.052
+Item: ('1-3  nights', 'Miscellaneous"', 'Air'), Support = 0.052
+Item: ('1-3  nights', 'Air', 'VFR"'), Support = 0.053
+Item: ('VFR"', 'Air', '8-14 nights'), Support = 0.057
+Item: ('Tunnel', 'Holiday"'), Support = 0.058
+Item: ('Air', '8-14 nights', 'Holiday"'), Support = 0.06
+Item: ('15+  nights', 'VFR"'), Support = 0.061
+Item: ('Business"', 'Air', '4-7  nights'), Support = 0.061
+Item: ('1-3  nights', 'Miscellaneous"'), Support = 0.062
+Item: ('1-3  nights', 'Air', 'Business"'), Support = 0.062
+Item: ('VFR"', 'Air', '4-7  nights'), Support = 0.064
+Item: ('1-3  nights', 'Air', 'Holiday"'), Support = 0.064
+Item: ('VFR"', '8-14 nights'), Support = 0.071
+Item: ('1-3  nights', 'VFR"'), Support = 0.071
+Item: ('Air', '4-7  nights', 'Holiday"'), Support = 0.073
+Item: ('Business"', '4-7  nights'), Support = 0.075
+Item: ('8-14 nights', 'Holiday"'), Support = 0.077
+Item: ('VFR"', '4-7  nights'), Support = 0.082
+Item: ('1-3  nights', 'Business"'), Support = 0.092
+Item: ('Sea',), Support = 0.098
+Item: ('Miscellaneous"', 'Air'), Support = 0.102
+Item: ('1-3  nights', 'Holiday"'), Support = 0.103
+Item: ('4-7  nights', 'Holiday"'), Support = 0.108
+Item: ('Miscellaneous"',), Support = 0.115
+Item: ('Tunnel',), Support = 0.124
+Item: ('15+  nights', 'Air'), Support = 0.143
+Item: ('15+  nights',), Support = 0.166
+Item: ('Air', '8-14 nights'), Support = 0.173
+Item: ('Air', 'Business"'), Support = 0.18
+Item: ('8-14 nights',), Support = 0.208
+Item: ('VFR"', 'Air'), Support = 0.226
+Item: ('Air', '4-7  nights'), Support = 0.227
+Item: ('Business"',), Support = 0.229
+Item: ('1-3  nights', 'Air'), Support = 0.235
+Item: ('Air', 'Holiday"'), Support = 0.239
+Item: ('VFR"',), Support = 0.284
+Item: ('4-7  nights',), Support = 0.297
+Item: ('1-3  nights',), Support = 0.33
+Item: ('Holiday"',), Support = 0.339
+Item: ('Air',), Support = 0.778
+
+------------------------ RULES:
+Rule: ('15+  nights',) ==> ('"USA',), Confidence = 0.05
+Rule: ('1-3  nights',) ==> ('Sea', 'Holiday"'), Confidence = 0.051
+Rule: ('Miscellaneous"',) ==> ('"USA',), Confidence = 0.052
+Rule: ('Sea',) ==> ('"Australia',), Confidence = 0.052
+Rule: ('Sea',) ==> ('15+  nights', 'Holiday"'), Confidence = 0.052
+Rule: ('Air',) ==> ('15+  nights', 'Holiday"'), Confidence = 0.053
+Rule: ('Tunnel',) ==> ('Business"', '4-7  nights'), Confidence = 0.054
+Rule: ('Sea',) ==> ('Miscellaneous"',), Confidence = 0.055
+Rule: ('Sea',) ==> ('"Irish Republic',), Confidence = 0.056
+Rule: ('Tunnel',) ==> ('"Australia',), Confidence = 0.056
+Rule: ('Sea',) ==> ('"USA',), Confidence = 0.057
+Rule: ('Tunnel',) ==> ('"Germany',), Confidence = 0.058
+Rule: ('Sea',) ==> ('"Belgium',), Confidence = 0.06
+Rule: ('Tunnel',) ==> ('VFR"', '8-14 nights'), Confidence = 0.06
+Rule: ('Tunnel',) ==> ('Miscellaneous"',), Confidence = 0.061
+Rule: ('Sea',) ==> ('VFR"', '8-14 nights'), Confidence = 0.062
+Rule: ('Business"',) ==> ('1-3  nights', 'Tunnel'), Confidence = 0.062
+Rule: ('Holiday"',) ==> ('1-3  nights', 'Tunnel'), Confidence = 0.064
+Rule: ('8-14 nights',) ==> ('Miscellaneous"', 'Air'), Confidence = 0.065
+Rule: ('Holiday"',) ==> ('4-7  nights', 'Tunnel'), Confidence = 0.065
+Rule: ('Business"',) ==> ('1-3  nights', 'Sea'), Confidence = 0.066
+Rule: ('1-3  nights',) ==> ('Tunnel', 'Holiday"'), Confidence = 0.066
+Rule: ('15+  nights', 'VFR"') ==> ('Sea',), Confidence = 0.066
+Rule: ('1-3  nights', 'Miscellaneous"') ==> ('Sea',), Confidence = 0.066
+Rule: ('Miscellaneous"',) ==> ('Tunnel',), Confidence = 0.066
+Rule: ('8-14 nights',) ==> ('Miscellaneous"',), Confidence = 0.067
+Rule: ('Tunnel',) ==> ('"Netherlands',), Confidence = 0.067
+Rule: ('Air',) ==> ('15+  nights', 'VFR"'), Confidence = 0.067
+Rule: ('15+  nights',) ==> ('Sea',), Confidence = 0.067
+Rule: ('Air',) ==> ('1-3  nights', 'Miscellaneous"'), Confidence = 0.068
+Rule: ('Sea',) ==> ('1-3  nights', 'VFR"'), Confidence = 0.068
+Rule: ('15+  nights', 'VFR"') ==> ('Tunnel',), Confidence = 0.068
+Rule: ('Air',) ==> ('1-3  nights', 'VFR"'), Confidence = 0.069
+Rule: ('Tunnel', 'Holiday"') ==> ('"USA',), Confidence = 0.069
+Rule: ('Tunnel', 'Holiday"') ==> ('15+  nights',), Confidence = 0.069
+Rule: ('15+  nights',) ==> ('Tunnel',), Confidence = 0.071
+Rule: ('Sea',) ==> ('Business"', '4-7  nights'), Confidence = 0.072
+Rule: ('8-14 nights',) ==> ('Sea',), Confidence = 0.072
+Rule: ('Sea',) ==> ('8-14 nights', 'Holiday"'), Confidence = 0.073
+Rule: ('Air',) ==> ('VFR"', '8-14 nights'), Confidence = 0.073
+Rule: ('4-7  nights',) ==> ('Tunnel', 'Holiday"'), Confidence = 0.074
+Rule: ('15+  nights',) ==> ('Miscellaneous"', 'Air'), Confidence = 0.077
+Rule: ('Air',) ==> ('8-14 nights', 'Holiday"'), Confidence = 0.077
+Rule: ('Air', '8-14 nights') ==> ('Miscellaneous"',), Confidence = 0.078
+Rule: ('Air',) ==> ('Business"', '4-7  nights'), Confidence = 0.078
+Rule: ('4-7  nights',) ==> ('Miscellaneous"', 'Air'), Confidence = 0.079
+Rule: ('15+  nights', 'Holiday"') ==> ('Tunnel',), Confidence = 0.079
+Rule: ('1-3  nights', 'Tunnel') ==> ('"USA',), Confidence = 0.08
+Rule: ('Air',) ==> ('1-3  nights', 'Business"'), Confidence = 0.08
+Rule: ('Tunnel',) ==> ('8-14 nights', 'Holiday"'), Confidence = 0.081
+Rule: ('1-3  nights', 'Miscellaneous"') ==> ('Tunnel',), Confidence = 0.081
+Rule: ('Tunnel',) ==> ('VFR"', '4-7  nights'), Confidence = 0.081
+Rule: ('Air',) ==> ('VFR"', '4-7  nights'), Confidence = 0.082
+Rule: ('Air',) ==> ('1-3  nights', 'Holiday"'), Confidence = 0.083
+Rule: ('15+  nights',) ==> ('Miscellaneous"',), Confidence = 0.085
+Rule: ('Sea',) ==> ('VFR"', '4-7  nights'), Confidence = 0.085
+Rule: ('VFR"', '8-14 nights') ==> ('Sea',), Confidence = 0.085
+Rule: ('1-3  nights', 'Tunnel') ==> ('"Netherlands',), Confidence = 0.086
+Rule: ('4-7  nights',) ==> ('Miscellaneous"',), Confidence = 0.086
+Rule: ('Tunnel',) ==> ('"Belgium',), Confidence = 0.086
+Rule: ('Tunnel',) ==> ('1-3  nights', 'VFR"'), Confidence = 0.087
+Rule: ('VFR"',) ==> ('Sea',), Confidence = 0.088
+Rule: ('Tunnel',) ==> ('"USA',), Confidence = 0.089
+Rule: ('15+  nights', 'Air') ==> ('Miscellaneous"',), Confidence = 0.089
+Rule: ('Business"', '4-7  nights') ==> ('Tunnel',), Confidence = 0.09
+Rule: ('15+  nights',) ==> ('Air', 'Study"'), Confidence = 0.092
+Rule: ('Business"',) ==> ('15+  nights', 'Air'), Confidence = 0.092
+Rule: ('Sea',) ==> ('"Netherlands',), Confidence = 0.092
+Rule: ('8-14 nights', 'Holiday"') ==> ('Sea',), Confidence = 0.093
+Rule: ('Air',) ==> ('4-7  nights', 'Holiday"'), Confidence = 0.094
+Rule: ('1-3  nights', 'VFR"') ==> ('Sea',), Confidence = 0.094
+Rule: ('1-3  nights', 'Sea') ==> ('"Netherlands',), Confidence = 0.094
+Rule: ('1-3  nights', 'Sea') ==> ('"France',), Confidence = 0.094
+Rule: ('Business"', '4-7  nights') ==> ('Sea',), Confidence = 0.094
+Rule: ('Tunnel',) ==> ('15+  nights',), Confidence = 0.095
+Rule: ('1-3  nights', 'Sea') ==> ('Miscellaneous"',), Confidence = 0.096
+Rule: ('1-3  nights', 'Tunnel') ==> ('"Belgium',), Confidence = 0.096
+Rule: ('1-3  nights', 'Tunnel') ==> ('Miscellaneous"',), Confidence = 0.096
+Rule: ('"France',) ==> ('1-3  nights', 'Sea'), Confidence = 0.096
+Rule: ('8-14 nights',) ==> ('Tunnel',), Confidence = 0.096
+Rule: ('1-3  nights', 'Tunnel') ==> ('"France',), Confidence = 0.099
+Rule: ('"USA',) ==> ('Tunnel', 'Holiday"'), Confidence = 0.099
+Rule: ('4-7  nights',) ==> ('Sea',), Confidence = 0.099
+Rule: ('15+  nights', 'Holiday"') ==> ('Sea',), Confidence = 0.101
+Rule: ('15+  nights',) ==> ('Study"',), Confidence = 0.102
+Rule: ('VFR"', '4-7  nights') ==> ('Sea',), Confidence = 0.102
+Rule: ('"USA',) ==> ('1-3  nights', 'Tunnel'), Confidence = 0.102
+Rule: ('Air', '4-7  nights') ==> ('Miscellaneous"',), Confidence = 0.103
+Rule: ('Business"',) ==> ('15+  nights',), Confidence = 0.103
+Rule: ('"France',) ==> ('VFR"', 'Sea'), Confidence = 0.105
+Rule: ('VFR"', '8-14 nights') ==> ('Tunnel',), Confidence = 0.106
+Rule: ('Business"',) ==> ('Tunnel',), Confidence = 0.106
+Rule: ('15+  nights', 'Air') ==> ('Study"',), Confidence = 0.106
+Rule: ('"France',) ==> ('Air', 'Holiday"'), Confidence = 0.106
+Rule: ('"France',) ==> ('4-7  nights', 'Tunnel'), Confidence = 0.106
+Rule: ('Business"',) ==> ('Sea',), Confidence = 0.107
+Rule: ('Sea',) ==> ('"Germany',), Confidence = 0.108
+Rule: ('Sea',) ==> ('"France',), Confidence = 0.108
+Rule: ('4-7  nights', 'Tunnel') ==> ('"France',), Confidence = 0.109
+Rule: ('"USA',) ==> ('Study"',), Confidence = 0.11
+Rule: ('"France',) ==> ('VFR"', 'Air'), Confidence = 0.11
+Rule: ('"France',) ==> ('VFR"', 'Tunnel'), Confidence = 0.11
+Rule: ('Miscellaneous"',) ==> ('15+  nights', 'Air'), Confidence = 0.11
+Rule: ('"France',) ==> ('Air', '4-7  nights'), Confidence = 0.112
+Rule: ('Sea',) ==> ('15+  nights',), Confidence = 0.114
+Rule: ('Tunnel',) ==> ('1-3  nights', 'Business"'), Confidence = 0.115
+Rule: ('VFR"',) ==> ('Tunnel',), Confidence = 0.115
+Rule: ('"USA',) ==> ('Miscellaneous"', 'Air'), Confidence = 0.115
+Rule: ('"Germany',) ==> ('Air', '8-14 nights'), Confidence = 0.116
+Rule: ('Air', 'Business"') ==> ('15+  nights',), Confidence = 0.117
+Rule: ('Miscellaneous"',) ==> ('Air', '8-14 nights'), Confidence = 0.117
+Rule: ('Tunnel',) ==> ('"France',), Confidence = 0.119
+Rule: ('Miscellaneous"',) ==> ('8-14 nights',), Confidence = 0.121
+Rule: ('Sea', 'Holiday"') ==> ('15+  nights',), Confidence = 0.121
+Rule: ('Miscellaneous"',) ==> ('15+  nights',), Confidence = 0.122
+Rule: ('Holiday"',) ==> ('15+  nights', 'Air'), Confidence = 0.122
+Rule: ('4-7  nights', 'Holiday"') ==> ('Sea',), Confidence = 0.122
+Rule: ('"France',) ==> ('1-3  nights', 'Tunnel'), Confidence = 0.123
+Rule: ('VFR"', '4-7  nights') ==> ('Tunnel',), Confidence = 0.123
+Rule: ('Miscellaneous"', 'Air') ==> ('15+  nights',), Confidence = 0.124
+Rule: ('"France',) ==> ('Miscellaneous"',), Confidence = 0.125
+Rule: ('"France',) ==> ('1-3  nights', 'Air'), Confidence = 0.125
+Rule: ('Holiday"',) ==> ('Sea',), Confidence = 0.125
+Rule: ('"Germany',) ==> ('Miscellaneous"',), Confidence = 0.126
+Rule: ('"Germany',) ==> ('Air', 'Holiday"'), Confidence = 0.126
+Rule: ('"USA',) ==> ('VFR"', 'Air'), Confidence = 0.127
+Rule: ('"USA',) ==> ('Air', 'Business"'), Confidence = 0.127
+Rule: ('"USA',) ==> ('Air', 'Holiday"'), Confidence = 0.127
+Rule: ('15+  nights',) ==> ('Air', 'Business"'), Confidence = 0.127
+Rule: ('VFR"', 'Tunnel') ==> ('15+  nights',), Confidence = 0.127
+Rule: ('"Netherlands',) ==> ('1-3  nights', 'Sea'), Confidence = 0.127
+Rule: ('"Germany',) ==> ('Air', 'Business"'), Confidence = 0.128
+Rule: ('1-3  nights',) ==> ('Sea',), Confidence = 0.129
+Rule: ('8-14 nights', 'Holiday"') ==> ('Tunnel',), Confidence = 0.13
+Rule: ('Air',) ==> ('Miscellaneous"',), Confidence = 0.131
+Rule: ('Miscellaneous"', 'Air') ==> ('8-14 nights',), Confidence = 0.132
+Rule: ('"Germany',) ==> ('VFR"', 'Air'), Confidence = 0.133
+Rule: ('Study"',) ==> ('"USA',), Confidence = 0.133
+Rule: ('Sea',) ==> ('4-7  nights', 'Holiday"'), Confidence = 0.135
+Rule: ('"USA',) ==> ('1-3  nights', 'Air'), Confidence = 0.136
+Rule: ('4-7  nights',) ==> ('Tunnel',), Confidence = 0.137
+Rule: ('"USA',) ==> ('Sea',), Confidence = 0.138
+Rule: ('"Germany',) ==> ('15+  nights',), Confidence = 0.139
+Rule: ('"Germany',) ==> ('Air', '4-7  nights'), Confidence = 0.141
+Rule: ('VFR"', 'Tunnel') ==> ('"France',), Confidence = 0.141
+Rule: ('"Netherlands',) ==> ('8-14 nights',), Confidence = 0.142
+Rule: ('"Netherlands',) ==> ('1-3  nights', 'Tunnel'), Confidence = 0.142
+Rule: ('15+  nights',) ==> ('Business"',), Confidence = 0.143
+Rule: ('"Australia',) ==> ('Air', '8-14 nights'), Confidence = 0.143
+Rule: ('"Australia',) ==> ('Air', '4-7  nights'), Confidence = 0.145
+Rule: ('"Netherlands',) ==> ('Air', '4-7  nights'), Confidence = 0.147
+Rule: ('15+  nights', 'Air') ==> ('Business"',), Confidence = 0.147
+Rule: ('"USA',) ==> ('Miscellaneous"',), Confidence = 0.147
+Rule: ('"Germany',) ==> ('1-3  nights', 'Air'), Confidence = 0.147
+Rule: ('"Australia',) ==> ('15+  nights', 'Air'), Confidence = 0.148
+Rule: ('"USA',) ==> ('15+  nights', 'Air'), Confidence = 0.149
+Rule: ('"USA',) ==> ('Air', '4-7  nights'), Confidence = 0.149
+Rule: ('Holiday"',) ==> ('15+  nights',), Confidence = 0.149
+Rule: ('Sea',) ==> ('8-14 nights',), Confidence = 0.152
+Rule: ('Sea',) ==> ('1-3  nights', 'Business"'), Confidence = 0.153
+Rule: ('1-3  nights', 'VFR"') ==> ('Tunnel',), Confidence = 0.153
+Rule: ('Business"',) ==> ('Air', '8-14 nights'), Confidence = 0.155
+Rule: ('1-3  nights', 'Business"') ==> ('Tunnel',), Confidence = 0.156
+Rule: ('1-3  nights', 'Sea') ==> ('VFR"',), Confidence = 0.156
+Rule: ('"USA',) ==> ('Air', '8-14 nights'), Confidence = 0.156
+Rule: ('"Australia',) ==> ('Air', 'Business"'), Confidence = 0.158
+Rule: ('1-3  nights',) ==> ('Tunnel',), Confidence = 0.158
+Rule: ('"France',) ==> ('15+  nights',), Confidence = 0.159
+Rule: ('1-3  nights',) ==> ('Miscellaneous"', 'Air'), Confidence = 0.159
+Rule: ('VFR"', 'Sea') ==> ('15+  nights',), Confidence = 0.16
+Rule: ('Tunnel',) ==> ('8-14 nights',), Confidence = 0.16
+Rule: ('1-3  nights',) ==> ('VFR"', 'Air'), Confidence = 0.162
+Rule: ('1-3  nights', 'Holiday"') ==> ('Sea',), Confidence = 0.163
+Rule: ('1-3  nights', 'Business"') ==> ('Sea',), Confidence = 0.164
+Rule: ('4-7  nights', 'Tunnel') ==> ('Business"',), Confidence = 0.165
+Rule: ('"Netherlands',) ==> ('1-3  nights', 'Air'), Confidence = 0.166
+Rule: ('"Australia',) ==> ('Sea',), Confidence = 0.167
+Rule: ('"Australia',) ==> ('VFR"', 'Air'), Confidence = 0.167
+Rule: ('"Australia',) ==> ('1-3  nights', 'Air'), Confidence = 0.167
+Rule: ('"Australia',) ==> ('Air', 'Holiday"'), Confidence = 0.167
+Rule: ('Business"',) ==> ('8-14 nights',), Confidence = 0.169
+Rule: ('Sea', 'Holiday"') ==> ('8-14 nights',), Confidence = 0.169
+Rule: ('Holiday"',) ==> ('Tunnel',), Confidence = 0.17
+Rule: ('8-14 nights',) ==> ('Air', 'Business"'), Confidence = 0.171
+Rule: ('Sea',) ==> ('1-3  nights', 'Holiday"'), Confidence = 0.172
+Rule: ('Air', 'Holiday"') ==> ('15+  nights',), Confidence = 0.173
+Rule: ('Tunnel', 'Holiday"') ==> ('8-14 nights',), Confidence = 0.174
+Rule: ('Tunnel',) ==> ('1-3  nights', 'Holiday"'), Confidence = 0.175
+Rule: ('VFR"', 'Sea') ==> ('"France',), Confidence = 0.175
+Rule: ('"Belgium',) ==> ('1-3  nights', 'Air'), Confidence = 0.175
+Rule: ('"Canada',) ==> ('Air', 'Business"'), Confidence = 0.176
+Rule: ('Tunnel',) ==> ('4-7  nights', 'Holiday"'), Confidence = 0.177
+Rule: ('Holiday"',) ==> ('Air', '8-14 nights'), Confidence = 0.178
+Rule: ('"Spain',) ==> ('15+  nights', 'Air'), Confidence = 0.179
+Rule: ('"Canada',) ==> ('Air', '8-14 nights'), Confidence = 0.18
+Rule: ('Air',) ==> ('15+  nights',), Confidence = 0.183
+Rule: ('VFR"',) ==> ('15+  nights', 'Air'), Confidence = 0.184
+Rule: ('8-14 nights',) ==> ('Business"',), Confidence = 0.186
+Rule: ('1-3  nights',) ==> ('Miscellaneous"',), Confidence = 0.187
+Rule: ('"Australia',) ==> ('Business"',), Confidence = 0.187
+Rule: ('VFR"',) ==> ('1-3  nights', 'Air'), Confidence = 0.188
+Rule: ('1-3  nights',) ==> ('Air', 'Business"'), Confidence = 0.189
+Rule: ('"Canada',) ==> ('Air', '4-7  nights'), Confidence = 0.19
+Rule: ('Holiday"',) ==> ('1-3  nights', 'Air'), Confidence = 0.19
+Rule: ('Study"',) ==> ('Air', '4-7  nights'), Confidence = 0.191
+Rule: ('"Italy',) ==> ('15+  nights',), Confidence = 0.191
+Rule: ('"India',) ==> ('Air', '8-14 nights'), Confidence = 0.194
+Rule: ('Tunnel',) ==> ('Business"',), Confidence = 0.195
+Rule: ('1-3  nights',) ==> ('Air', 'Holiday"'), Confidence = 0.195
+Rule: ('Air', '"USA') ==> ('Miscellaneous"',), Confidence = 0.196
+Rule: ('Study"',) ==> ('Air', '8-14 nights'), Confidence = 0.196
+Rule: ('"Brazil',) ==> ('Air', '4-7  nights'), Confidence = 0.197
+Rule: ('Air', 'Business"') ==> ('8-14 nights',), Confidence = 0.198
+Rule: ('"Spain',) ==> ('15+  nights',), Confidence = 0.198
+Rule: ('"Canada',) ==> ('Business"',), Confidence = 0.199
+Rule: ('"Germany',) ==> ('Tunnel',), Confidence = 0.2
+Rule: ('"Poland',) ==> ('Sea',), Confidence = 0.201
+Rule: ('"Brazil',) ==> ('VFR"',), Confidence = 0.201
+Rule: ('VFR"',) ==> ('Air', '8-14 nights'), Confidence = 0.201
+Rule: ('"France',) ==> ('8-14 nights',), Confidence = 0.202
+Rule: ('Study"',) ==> ('4-7  nights',), Confidence = 0.203
+Rule: ('"China',) ==> ('Air', 'Business"'), Confidence = 0.203
+Rule: ('"India',) ==> ('1-3  nights', 'Air'), Confidence = 0.203
+Rule: ('Miscellaneous"',) ==> ('Air', '4-7  nights'), Confidence = 0.203
+Rule: ('4-7  nights', 'Holiday"') ==> ('Tunnel',), Confidence = 0.204
+Rule: ('"Brazil',) ==> ('1-3  nights', 'Air'), Confidence = 0.204
+Rule: ('"Spain',) ==> ('Air', 'Holiday"'), Confidence = 0.205
+Rule: ('"USA',) ==> ('15+  nights',), Confidence = 0.205
+Rule: ('4-7  nights',) ==> ('Air', 'Business"'), Confidence = 0.205
+Rule: ('Air', '8-14 nights') ==> ('Business"',), Confidence = 0.206
+Rule: ('"Italy',) ==> ('Air', 'Holiday"'), Confidence = 0.206
+Rule: ('"France',) ==> ('Business"',), Confidence = 0.206
+Rule: ('"India',) ==> ('8-14 nights',), Confidence = 0.206
+Rule: ('"India',) ==> ('Air', '4-7  nights'), Confidence = 0.206
+Rule: ('"India',) ==> ('Air', 'Holiday"'), Confidence = 0.206
+Rule: ('"Belgium',) ==> ('Business"',), Confidence = 0.208
+Rule: ('"Germany',) ==> ('8-14 nights',), Confidence = 0.208
+Rule: ('1-3  nights', 'Tunnel') ==> ('VFR"',), Confidence = 0.209
+Rule: ('"Italy',) ==> ('8-14 nights',), Confidence = 0.209
+Rule: ('Air', 'Study"') ==> ('4-7  nights',), Confidence = 0.21
+Rule: ('1-3  nights', 'Holiday"') ==> ('Tunnel',), Confidence = 0.211
+Rule: ('"Brazil',) ==> ('8-14 nights',), Confidence = 0.212
+Rule: ('"USA',) ==> ('VFR"',), Confidence = 0.212
+Rule: ('"India',) ==> ('VFR"', 'Air'), Confidence = 0.213
+Rule: ('VFR"',) ==> ('15+  nights',), Confidence = 0.213
+Rule: ('"United Arab Emirates',) ==> ('15+  nights',), Confidence = 0.213
+Rule: ('Study"',) ==> ('8-14 nights',), Confidence = 0.214
+Rule: ('4-7  nights',) ==> ('VFR"', 'Air'), Confidence = 0.214
+Rule: ('"Spain',) ==> ('VFR"', 'Air'), Confidence = 0.214
+Rule: ('"China',) ==> ('15+  nights', 'Air'), Confidence = 0.214
+Rule: ('Air', '"USA') ==> ('VFR"',), Confidence = 0.215
+Rule: ('Air', '"USA') ==> ('Business"',), Confidence = 0.215
+Rule: ('Air', '"USA') ==> ('Holiday"',), Confidence = 0.215
+Rule: ('"Poland',) ==> ('VFR"', 'Air'), Confidence = 0.215
+Rule: ('Holiday"',) ==> ('Air', '4-7  nights'), Confidence = 0.215
+Rule: ('Air', 'Study"') ==> ('8-14 nights',), Confidence = 0.215
+Rule: ('1-3  nights',) ==> ('VFR"',), Confidence = 0.215
+Rule: ('"Irish Republic',) ==> ('VFR"', 'Air'), Confidence = 0.217
+Rule: ('"United Arab Emirates',) ==> ('Air', '8-14 nights'), Confidence = 0.217
+Rule: ('"Belgium',) ==> ('1-3  nights', 'Tunnel'), Confidence = 0.218
+Rule: ('"China',) ==> ('1-3  nights', 'Air'), Confidence = 0.218
+Rule: ('"Hong Kong',) ==> ('Air', 'Business"'), Confidence = 0.218
+Rule: ('"Canada',) ==> ('VFR"', 'Air'), Confidence = 0.219
+Rule: ('"Canada',) ==> ('Air', 'Holiday"'), Confidence = 0.219
+Rule: ('"India',) ==> ('Air', 'Business"'), Confidence = 0.219
+Rule: ('"India',) ==> ('15+  nights', 'Air'), Confidence = 0.219
+Rule: ('"Other Eastern Europe',) ==> ('Air', 'Holiday"'), Confidence = 0.22
+Rule: ('"USA',) ==> ('Business"',), Confidence = 0.22
+Rule: ('"Irish Republic',) ==> ('Holiday"',), Confidence = 0.22
+Rule: ('"Spain',) ==> ('1-3  nights', 'Air'), Confidence = 0.221
+Rule: ('"Netherlands',) ==> ('Business"',), Confidence = 0.221
+Rule: ('"China',) ==> ('Business"',), Confidence = 0.222
+Rule: ('"China',) ==> ('Air', '4-7  nights'), Confidence = 0.222
+Rule: ('Air',) ==> ('8-14 nights',), Confidence = 0.222
+Rule: ('"Canada',) ==> ('1-3  nights', 'Air'), Confidence = 0.222
+Rule: ('"Hong Kong',) ==> ('Business"',), Confidence = 0.222
+Rule: ('Miscellaneous"',) ==> ('4-7  nights',), Confidence = 0.222
+Rule: ('1-3  nights', 'Air') ==> ('Miscellaneous"',), Confidence = 0.223
+Rule: ('"Irish Republic',) ==> ('Air', '4-7  nights'), Confidence = 0.224
+Rule: ('VFR"',) ==> ('Air', '4-7  nights'), Confidence = 0.224
+Rule: ('"Switzerland',) ==> ('8-14 nights',), Confidence = 0.225
+Rule: ('"Poland',) ==> ('1-3  nights', 'Air'), Confidence = 0.225
+Rule: ('"Romania',) ==> ('VFR"', 'Air'), Confidence = 0.226
+Rule: ('"China',) ==> ('VFR"', 'Air'), Confidence = 0.226
+Rule: ('"Australia',) ==> ('15+  nights',), Confidence = 0.227
+Rule: ('Air', '"China') ==> ('Business"',), Confidence = 0.227
+Rule: ('1-3  nights', 'Air') ==> ('VFR"',), Confidence = 0.227
+Rule: ('"Other Eastern Europe',) ==> ('Air', '4-7  nights'), Confidence = 0.227
+Rule: ('Holiday"',) ==> ('8-14 nights',), Confidence = 0.228
+Rule: ('"Australia',) ==> ('Tunnel',), Confidence = 0.229
+Rule: ('"Australia',) ==> ('8-14 nights',), Confidence = 0.229
+Rule: ('"Spain', 'Air') ==> ('15+  nights',), Confidence = 0.229
+Rule: ('VFR"', 'Tunnel') ==> ('8-14 nights',), Confidence = 0.229
+Rule: ('"United Arab Emirates',) ==> ('8-14 nights',), Confidence = 0.229
+Rule: ('"United Arab Emirates',) ==> ('Air', 'Business"'), Confidence = 0.229
+Rule: ('Miscellaneous"', 'Air') ==> ('4-7  nights',), Confidence = 0.229
+Rule: ('"Romania',) ==> ('1-3  nights', 'Air'), Confidence = 0.229
+Rule: ('"China',) ==> ('15+  nights',), Confidence = 0.229
+Rule: ('"Germany',) ==> ('Business"',), Confidence = 0.229
+Rule: ('"Germany', 'Air') ==> ('8-14 nights',), Confidence = 0.23
+Rule: ('Air', '"USA') ==> ('1-3  nights',), Confidence = 0.23
+Rule: ('"Italy',) ==> ('Air', '4-7  nights'), Confidence = 0.23
+Rule: ('"Irish Republic',) ==> ('Business"',), Confidence = 0.231
+Rule: ('Air',) ==> ('Business"',), Confidence = 0.231
+Rule: ('VFR"', 'Air') ==> ('15+  nights',), Confidence = 0.231
+Rule: ('"Canada',) ==> ('8-14 nights',), Confidence = 0.232
+Rule: ('"Japan',) ==> ('VFR"', 'Air'), Confidence = 0.232
+Rule: ('"Switzerland',) ==> ('Air', 'Holiday"'), Confidence = 0.233
+Rule: ('"Italy',) ==> ('Business"',), Confidence = 0.234
+Rule: ('"Italy',) ==> ('VFR"', 'Air'), Confidence = 0.234
+Rule: ('"Hong Kong',) ==> ('Air', '8-14 nights'), Confidence = 0.235
+Rule: ('Air', '"India') ==> ('8-14 nights',), Confidence = 0.235
+Rule: ('VFR"', 'Air') ==> ('1-3  nights',), Confidence = 0.235
+Rule: ('"India',) ==> ('Business"',), Confidence = 0.235
+Rule: ('Air', '"United Arab Emirates') ==> ('8-14 nights',), Confidence = 0.236
+Rule: ('Air', '"Australia') ==> ('8-14 nights',), Confidence = 0.237
+Rule: ('"Japan',) ==> ('Air', '4-7  nights'), Confidence = 0.237
+Rule: ('"Romania',) ==> ('Sea',), Confidence = 0.237
+Rule: ('"China',) ==> ('VFR"',), Confidence = 0.237
+Rule: ('"Brazil',) ==> ('Air', 'Holiday"'), Confidence = 0.237
+Rule: ('"Switzerland',) ==> ('VFR"', 'Air'), Confidence = 0.237
+Rule: ('"Hong Kong',) ==> ('Air', '4-7  nights'), Confidence = 0.239
+Rule: ('"India',) ==> ('VFR"',), Confidence = 0.239
+Rule: ('"India',) ==> ('15+  nights',), Confidence = 0.239
+Rule: ('"Poland',) ==> ('Holiday"',), Confidence = 0.239
+Rule: ('4-7  nights', 'Sea') ==> ('Business"',), Confidence = 0.239
+Rule: ('Air', '"China') ==> ('15+  nights',), Confidence = 0.239
+Rule: ('"Other Central & South America',) ==> ('Air', 'Holiday"'), Confidence = 0.24
+Rule: ('"USA',) ==> ('8-14 nights',), Confidence = 0.24
+Rule: ('"China',) ==> ('Air', '8-14 nights'), Confidence = 0.241
+Rule: ('Air', '"Australia') ==> ('4-7  nights',), Confidence = 0.241
+Rule: ('VFR"', 'Sea') ==> ('8-14 nights',), Confidence = 0.241
+Rule: ('"Japan',) ==> ('VFR"',), Confidence = 0.241
+Rule: ('"Canada', 'Air') ==> ('Business"',), Confidence = 0.242
+Rule: ('Air', '"Hong Kong') ==> ('Business"',), Confidence = 0.243
+Rule: ('"Other Eastern Europe',) ==> ('VFR"', 'Air'), Confidence = 0.243
+Rule: ('"Spain',) ==> ('Air', '4-7  nights'), Confidence = 0.244
+Rule: ('Air', '"China') ==> ('1-3  nights',), Confidence = 0.244
+Rule: ('Air', '"Italy') ==> ('Holiday"',), Confidence = 0.245
+Rule: ('4-7  nights',) ==> ('Air', 'Holiday"'), Confidence = 0.245
+Rule: ('Air', '"Australia') ==> ('15+  nights',), Confidence = 0.245
+Rule: ('"United Arab Emirates',) ==> ('Business"',), Confidence = 0.245
+Rule: ('"New Zealand',) ==> ('15+  nights',), Confidence = 0.246
+Rule: ('"Switzerland',) ==> ('Air', '4-7  nights'), Confidence = 0.246
+Rule: ('"Canada', 'Air') ==> ('8-14 nights',), Confidence = 0.247
+Rule: ('"Hong Kong',) ==> ('1-3  nights', 'Air'), Confidence = 0.247
+Rule: ('"Other Eastern Europe',) ==> ('Holiday"',), Confidence = 0.247
+Rule: ('"Other Eastern Europe',) ==> ('1-3  nights', 'Air'), Confidence = 0.247
+Rule: ('Air', '"India') ==> ('1-3  nights',), Confidence = 0.247
+Rule: ('"Singapore',) ==> ('Business"',), Confidence = 0.248
+Rule: ('"Singapore',) ==> ('1-3  nights', 'Air'), Confidence = 0.248
+Rule: ('Air', '"China') ==> ('4-7  nights',), Confidence = 0.248
+Rule: ('"China',) ==> ('Air', 'Holiday"'), Confidence = 0.248
+Rule: ('"Italy',) ==> ('1-3  nights', 'Air'), Confidence = 0.248
+Rule: ('VFR"',) ==> ('8-14 nights',), Confidence = 0.248
+Rule: ('4-7  nights', 'Tunnel') ==> ('VFR"',), Confidence = 0.249
+Rule: ('Air', '"United Arab Emirates') ==> ('Business"',), Confidence = 0.249
+Rule: ('"United Arab Emirates',) ==> ('Air', '4-7  nights'), Confidence = 0.249
+Rule: ('"United Arab Emirates',) ==> ('1-3  nights', 'Air'), Confidence = 0.249
+Rule: ('VFR"',) ==> ('1-3  nights',), Confidence = 0.249
+Rule: ('"New Zealand',) ==> ('4-7  nights',), Confidence = 0.25
+Rule: ('"New Zealand',) ==> ('Air', 'Holiday"'), Confidence = 0.25
+Rule: ('Sea',) ==> ('Business"',), Confidence = 0.25
+Rule: ('15+  nights',) ==> ('Air', 'Holiday"'), Confidence = 0.25
+Rule: ('Air', '"India') ==> ('4-7  nights',), Confidence = 0.251
+Rule: ('Air', '"India') ==> ('Holiday"',), Confidence = 0.251
+Rule: ('"Germany', 'Air') ==> ('Holiday"',), Confidence = 0.251
+Rule: ('"Malaysia',) ==> ('Air', '4-7  nights'), Confidence = 0.251
+Rule: ('"Australia',) ==> ('4-7  nights',), Confidence = 0.251
+Rule: ('4-7  nights',) ==> ('Business"',), Confidence = 0.251
+Rule: ('"China',) ==> ('1-3  nights',), Confidence = 0.252
+Rule: ('"China',) ==> ('8-14 nights',), Confidence = 0.252
+Rule: ('Air', 'Holiday"') ==> ('8-14 nights',), Confidence = 0.252
+Rule: ('VFR"', 'Air') ==> ('8-14 nights',), Confidence = 0.252
+Rule: ('Air', '"China') ==> ('VFR"',), Confidence = 0.252
+Rule: ('Air', '"USA') ==> ('15+  nights',), Confidence = 0.252
+Rule: ('Air', '"USA') ==> ('4-7  nights',), Confidence = 0.252
+Rule: ('"Japan',) ==> ('1-3  nights', 'Air'), Confidence = 0.254
+Rule: ('"New Zealand',) ==> ('VFR"', 'Air'), Confidence = 0.254
+Rule: ('"France',) ==> ('Sea',), Confidence = 0.255
+Rule: ('"Germany', 'Air') ==> ('Business"',), Confidence = 0.255
+Rule: ('Sea',) ==> ('VFR"',), Confidence = 0.255
+Rule: ('"Malaysia',) ==> ('8-14 nights',), Confidence = 0.256
+Rule: ('"Singapore',) ==> ('VFR"', 'Air'), Confidence = 0.257
+Rule: ('"Other Asia',) ==> ('4-7  nights',), Confidence = 0.257
+Rule: ('"Other Africa',) ==> ('Business"',), Confidence = 0.257
+Rule: ('"Other Africa',) ==> ('Air', '8-14 nights'), Confidence = 0.257
+Rule: ('"Belgium',) ==> ('Sea',), Confidence = 0.257
+Rule: ('"Other Central & South America',) ==> ('1-3  nights', 'Air'), Confidence = 0.258
+Rule: ('"South Africa',) ==> ('Air', '4-7  nights'), Confidence = 0.258
+Rule: ('"Japan',) ==> ('Air', 'Holiday"'), Confidence = 0.259
+Rule: ('Air', '"India') ==> ('VFR"',), Confidence = 0.259
+Rule: ('"Canada', 'Air') ==> ('4-7  nights',), Confidence = 0.26
+Rule: ('"Malaysia',) ==> ('VFR"', 'Air'), Confidence = 0.26
+Rule: ('"Australia',) ==> ('VFR"',), Confidence = 0.261
+Rule: ('Air', '"Australia') ==> ('Business"',), Confidence = 0.261
+Rule: ('Air', '"Hong Kong') ==> ('8-14 nights',), Confidence = 0.261
+Rule: ('"Other Asia',) ==> ('1-3  nights',), Confidence = 0.262
+Rule: ('"Other Asia',) ==> ('8-14 nights',), Confidence = 0.262
+Rule: ('"Other Asia',) ==> ('VFR"', 'Air'), Confidence = 0.262
+Rule: ('Tunnel',) ==> ('VFR"',), Confidence = 0.262
+Rule: ('"Other Central & South America',) ==> ('VFR"', 'Air'), Confidence = 0.262
+Rule: ('"Other Africa',) ==> ('8-14 nights',), Confidence = 0.262
+Rule: ('"Other Africa',) ==> ('Air', '4-7  nights'), Confidence = 0.262
+Rule: ('"Nigeria',) ==> ('4-7  nights',), Confidence = 0.262
+Rule: ('"Spain', 'Air') ==> ('Holiday"',), Confidence = 0.262
+Rule: ('"Spain',) ==> ('Holiday"',), Confidence = 0.263
+Rule: ('"Spain',) ==> ('VFR"',), Confidence = 0.263
+Rule: ('"Japan',) ==> ('Air', 'Business"'), Confidence = 0.263
+Rule: ('"Hong Kong',) ==> ('8-14 nights',), Confidence = 0.263
+Rule: ('"Hong Kong',) ==> ('VFR"', 'Air'), Confidence = 0.263
+Rule: ('"Hong Kong',) ==> ('Air', 'Holiday"'), Confidence = 0.263
+Rule: ('Air', '"Brazil') ==> ('4-7  nights',), Confidence = 0.263
+Rule: ('"Irish Republic',) ==> ('Sea',), Confidence = 0.264
+Rule: ('"Irish Republic',) ==> ('1-3  nights', 'Air'), Confidence = 0.264
+Rule: ('"Germany', 'Air') ==> ('VFR"',), Confidence = 0.264
+Rule: ('Air', '"Japan') ==> ('VFR"',), Confidence = 0.264
+Rule: ('"India',) ==> ('4-7  nights',), Confidence = 0.265
+Rule: ('"United Arab Emirates',) ==> ('VFR"', 'Air'), Confidence = 0.265
+Rule: ('Air', '"USA') ==> ('8-14 nights',), Confidence = 0.265
+Rule: ('VFR"', 'Sea') ==> ('1-3  nights',), Confidence = 0.265
+Rule: ('1-3  nights', 'Air') ==> ('Business"',), Confidence = 0.265
+Rule: ('"Singapore',) ==> ('VFR"',), Confidence = 0.266
+Rule: ('Air', '"Hong Kong') ==> ('4-7  nights',), Confidence = 0.266
+Rule: ('"Spain',) ==> ('Business"',), Confidence = 0.266
+Rule: ('"Other Asia',) ==> ('VFR"',), Confidence = 0.267
+Rule: ('Air', '"India') ==> ('Business"',), Confidence = 0.267
+Rule: ('Air', '"India') ==> ('15+  nights',), Confidence = 0.267
+Rule: ('"Netherlands',) ==> ('Tunnel',), Confidence = 0.267
+Rule: ('"China',) ==> ('4-7  nights',), Confidence = 0.267
+Rule: ('Business"',) ==> ('Air', '4-7  nights'), Confidence = 0.267
+Rule: ('"USA',) ==> ('4-7  nights',), Confidence = 0.268
+Rule: ('Air', '4-7  nights') ==> ('Business"',), Confidence = 0.269
+Rule: ('Air', '"Japan') ==> ('4-7  nights',), Confidence = 0.269
+Rule: ('"United Arab Emirates',) ==> ('Air', 'Holiday"'), Confidence = 0.269
+Rule: ('Air', '"China') ==> ('8-14 nights',), Confidence = 0.269
+Rule: ('"Sweden',) ==> ('Holiday"',), Confidence = 0.27
+Rule: ('Air', 'Holiday"') ==> ('1-3  nights',), Confidence = 0.27
+Rule: ('Air', '"United Arab Emirates') ==> ('4-7  nights',), Confidence = 0.27
+Rule: ('Air', '"United Arab Emirates') ==> ('1-3  nights',), Confidence = 0.27
+Rule: ('"Singapore',) ==> ('4-7  nights',), Confidence = 0.271
+Rule: ('"Romania',) ==> ('4-7  nights',), Confidence = 0.271
+Rule: ('"Israel',) ==> ('Air', '4-7  nights'), Confidence = 0.271
+Rule: ('"Hong Kong',) ==> ('4-7  nights',), Confidence = 0.272
+Rule: ('"USA',) ==> ('Tunnel',), Confidence = 0.272
+Rule: ('"Japan',) ==> ('Business"',), Confidence = 0.272
+Rule: ('"Nigeria',) ==> ('1-3  nights',), Confidence = 0.272
+Rule: ('"South Africa',) ==> ('4-7  nights',), Confidence = 0.272
+Rule: ('"South Africa',) ==> ('1-3  nights', 'Air'), Confidence = 0.272
+Rule: ('Business"',) ==> ('1-3  nights', 'Air'), Confidence = 0.273
+Rule: ('"Saudi Arabia',) ==> ('VFR"', 'Air'), Confidence = 0.273
+Rule: ('"Saudi Arabia',) ==> ('Air', '4-7  nights'), Confidence = 0.273
+Rule: ('"Italy',) ==> ('Holiday"',), Confidence = 0.273
+Rule: ('"Italy',) ==> ('VFR"',), Confidence = 0.273
+Rule: ('Air', '"France') ==> ('Holiday"',), Confidence = 0.273
+Rule: ('Air', '"Brazil') ==> ('1-3  nights',), Confidence = 0.273
+Rule: ('1-3  nights', 'Tunnel') ==> ('Business"',), Confidence = 0.274
+Rule: ('"Belgium',) ==> ('Air',), Confidence = 0.274
+Rule: ('1-3  nights', 'Air') ==> ('Holiday"',), Confidence = 0.274
+Rule: ('Air', '"Italy') ==> ('4-7  nights',), Confidence = 0.274
+Rule: ('"Canada',) ==> ('VFR"',), Confidence = 0.275
+Rule: ('8-14 nights',) ==> ('VFR"', 'Air'), Confidence = 0.275
+Rule: ('"Spain', 'Air') ==> ('VFR"',), Confidence = 0.275
+Rule: ('"South Africa', 'Air') ==> ('4-7  nights',), Confidence = 0.275
+Rule: ('Air', '"Hong Kong') ==> ('1-3  nights',), Confidence = 0.275
+Rule: ('"Other Western Europe',) ==> ('Holiday"',), Confidence = 0.276
+Rule: ('"Hong Kong',) ==> ('1-3  nights',), Confidence = 0.276
+Rule: ('"Other Africa', 'Air') ==> ('8-14 nights',), Confidence = 0.276
+Rule: ('"New Zealand',) ==> ('1-3  nights',), Confidence = 0.276
+Rule: ('4-7  nights',) ==> ('VFR"',), Confidence = 0.276
+Rule: ('"United Arab Emirates',) ==> ('VFR"',), Confidence = 0.277
+Rule: ('"United Arab Emirates',) ==> ('4-7  nights',), Confidence = 0.277
+Rule: ('Air', '"Singapore') ==> ('1-3  nights',), Confidence = 0.277
+Rule: ('Business"', 'Tunnel') ==> ('4-7  nights',), Confidence = 0.277
+Rule: ('Air', '"China') ==> ('Holiday"',), Confidence = 0.277
+Rule: ('Air', '"Australia') ==> ('VFR"',), Confidence = 0.278
+Rule: ('Air', '"Australia') ==> ('1-3  nights',), Confidence = 0.278
+Rule: ('Air', '"Australia') ==> ('Holiday"',), Confidence = 0.278
+Rule: ('"Canada',) ==> ('4-7  nights',), Confidence = 0.278
+Rule: ('1-3  nights',) ==> ('Business"',), Confidence = 0.278
+Rule: ('"Romania',) ==> ('Holiday"',), Confidence = 0.278
+Rule: ('Air', '"Italy') ==> ('VFR"',), Confidence = 0.278
+Rule: ('1-3  nights', '"France') ==> ('Sea',), Confidence = 0.279
+Rule: ('Air', '4-7  nights') ==> ('VFR"',), Confidence = 0.28
+Rule: ('"Italy',) ==> ('4-7  nights',), Confidence = 0.28
+Rule: ('"Germany', 'Air') ==> ('4-7  nights',), Confidence = 0.28
+Rule: ('"Portugal',) ==> ('Holiday"',), Confidence = 0.281
+Rule: ('Air', '"Other Asia') ==> ('VFR"',), Confidence = 0.281
+Rule: ('"United Arab Emirates',) ==> ('1-3  nights',), Confidence = 0.281
+Rule: ('"Israel',) ==> ('VFR"', 'Air'), Confidence = 0.281
+Rule: ('"Brazil',) ==> ('4-7  nights',), Confidence = 0.281
+Rule: ('VFR"', 'Air') ==> ('4-7  nights',), Confidence = 0.281
+Rule: ('"Other Africa', 'Air') ==> ('4-7  nights',), Confidence = 0.281
+Rule: ('"Other Africa',) ==> ('4-7  nights',), Confidence = 0.282
+Rule: ('"Romania',) ==> ('Business"',), Confidence = 0.282
+Rule: ('"Saudi Arabia',) ==> ('VFR"',), Confidence = 0.282
+Rule: ('"Other Eastern Europe',) ==> ('VFR"',), Confidence = 0.282
+Rule: ('Air', '"France') ==> ('VFR"',), Confidence = 0.282
+Rule: ('"Spain', 'Air') ==> ('1-3  nights',), Confidence = 0.283
+Rule: ('"Switzerland',) ==> ('1-3  nights', 'Air'), Confidence = 0.284
+Rule: ('"Hong Kong',) ==> ('VFR"',), Confidence = 0.284
+Rule: ('"Other Eastern Europe', 'Air') ==> ('Holiday"',), Confidence = 0.284
+Rule: ('"Singapore',) ==> ('1-3  nights',), Confidence = 0.284
+Rule: ('"Russia',) ==> ('4-7  nights',), Confidence = 0.285
+Rule: ('4-7  nights', 'Sea') ==> ('VFR"',), Confidence = 0.285
+Rule: ('"Portugal',) ==> ('Business"',), Confidence = 0.286
+Rule: ('"Israel',) ==> ('Air', 'Holiday"'), Confidence = 0.286
+Rule: ('Business"', 'Sea') ==> ('4-7  nights',), Confidence = 0.286
+Rule: ('"Saudi Arabia', 'Air') ==> ('VFR"',), Confidence = 0.286
+Rule: ('"Saudi Arabia', 'Air') ==> ('4-7  nights',), Confidence = 0.286
+Rule: ('"USA',) ==> ('1-3  nights',), Confidence = 0.287
+Rule: ('"France',) ==> ('Holiday"',), Confidence = 0.287
+Rule: ('Air', '"France') ==> ('4-7  nights',), Confidence = 0.287
+Rule: ('"Saudi Arabia',) ==> ('4-7  nights',), Confidence = 0.287
+Rule: ('"South Korea',) ==> ('4-7  nights',), Confidence = 0.287
+Rule: ('"Nigeria',) ==> ('Air', 'Holiday"'), Confidence = 0.287
+Rule: ('Air', '"Singapore') ==> ('VFR"',), Confidence = 0.287
+Rule: ('Air', '"United Arab Emirates') ==> ('VFR"',), Confidence = 0.288
+Rule: ('"Malaysia',) ==> ('Air', 'Holiday"'), Confidence = 0.288
+Rule: ('Air', '"Other Central & South America') ==> ('Holiday"',), Confidence = 0.288
+Rule: ('"Other Central & South America',) ==> ('VFR"',), Confidence = 0.288
+Rule: ('"Other Central & South America',) ==> ('4-7  nights',), Confidence = 0.288
+Rule: ('"Netherlands',) ==> ('Sea',), Confidence = 0.288
+Rule: ('Air', '"Japan') ==> ('1-3  nights',), Confidence = 0.289
+Rule: ('VFR"',) ==> ('4-7  nights',), Confidence = 0.289
+Rule: ('"Sweden',) ==> ('VFR"', 'Air'), Confidence = 0.289
+Rule: ('"Japan',) ==> ('4-7  nights',), Confidence = 0.289
+Rule: ('Air', '"Switzerland') ==> ('Holiday"',), Confidence = 0.289
+Rule: ('8-14 nights',) ==> ('Air', 'Holiday"'), Confidence = 0.29
+Rule: ('"Russia',) ==> ('Air', 'Holiday"'), Confidence = 0.29
+Rule: ('"South Africa', 'Air') ==> ('1-3  nights',), Confidence = 0.29
+Rule: ('"India',) ==> ('1-3  nights',), Confidence = 0.29
+Rule: ('15+  nights', 'Air') ==> ('Holiday"',), Confidence = 0.29
+Rule: ('"South Africa',) ==> ('Air', 'Holiday"'), Confidence = 0.291
+Rule: ('"Other Africa',) ==> ('Holiday"',), Confidence = 0.291
+Rule: ('Air',) ==> ('VFR"',), Confidence = 0.291
+Rule: ('Air', '"United Arab Emirates') ==> ('Holiday"',), Confidence = 0.292
+Rule: ('"Spain',) ==> ('4-7  nights',), Confidence = 0.292
+Rule: ('"Malaysia',) ==> ('4-7  nights',), Confidence = 0.292
+Rule: ('Air',) ==> ('4-7  nights',), Confidence = 0.292
+Rule: ('1-3  nights', '"Netherlands') ==> ('Sea',), Confidence = 0.293
+Rule: ('"Germany', 'Air') ==> ('1-3  nights',), Confidence = 0.293
+Rule: ('"Australia',) ==> ('1-3  nights',), Confidence = 0.293
+Rule: ('Air', '"Japan') ==> ('Holiday"',), Confidence = 0.294
+Rule: ('"Singapore',) ==> ('Air', 'Holiday"'), Confidence = 0.294
+Rule: ('Air', '"Hong Kong') ==> ('VFR"',), Confidence = 0.294
+Rule: ('Air', '"Hong Kong') ==> ('Holiday"',), Confidence = 0.294
+Rule: ('"Other Eastern Europe', 'Air') ==> ('4-7  nights',), Confidence = 0.294
+Rule: ('"Argentina',) ==> ('4-7  nights',), Confidence = 0.294
+Rule: ('Air', '"Switzerland') ==> ('VFR"',), Confidence = 0.295
+Rule: ('"Russia',) ==> ('1-3  nights', 'Air'), Confidence = 0.295
+Rule: ('Air', '"Italy') ==> ('1-3  nights',), Confidence = 0.295
+Rule: ('Air', '"Malaysia') ==> ('4-7  nights',), Confidence = 0.296
+Rule: ('"Portugal',) ==> ('4-7  nights',), Confidence = 0.296
+Rule: ('Air', '"Nigeria') ==> ('Holiday"',), Confidence = 0.296
+Rule: ('"France',) ==> ('4-7  nights',), Confidence = 0.296
+Rule: ('"Malaysia',) ==> ('1-3  nights',), Confidence = 0.297
+Rule: ('"Malaysia',) ==> ('VFR"',), Confidence = 0.297
+Rule: ('"Germany',) ==> ('Sea',), Confidence = 0.297
+Rule: ('"South Korea',) ==> ('Air', 'Holiday"'), Confidence = 0.297
+Rule: ('Air', '"Israel') ==> ('4-7  nights',), Confidence = 0.297
+Rule: ('Air', '"Japan') ==> ('Business"',), Confidence = 0.299
+Rule: ('"Germany',) ==> ('VFR"',), Confidence = 0.299
+Rule: ('"Sweden',) ==> ('Air', '4-7  nights'), Confidence = 0.299
+Rule: ('Sea',) ==> ('4-7  nights',), Confidence = 0.299
+Rule: ('Tunnel', '"France') ==> ('4-7  nights',), Confidence = 0.299
+Rule: ('"Canada', 'Air') ==> ('VFR"',), Confidence = 0.3
+Rule: ('"Canada', 'Air') ==> ('Holiday"',), Confidence = 0.3
+Rule: ('"South Africa',) ==> ('1-3  nights',), Confidence = 0.3
+Rule: ('"Israel',) ==> ('1-3  nights', 'Air'), Confidence = 0.3
+Rule: ('"Switzerland',) ==> ('VFR"',), Confidence = 0.301
+Rule: ('"Other Africa',) ==> ('VFR"', 'Air'), Confidence = 0.301
+Rule: ('"Portugal',) ==> ('VFR"', 'Air'), Confidence = 0.301
+Rule: ('"Other Western Europe',) ==> ('Air', '4-7  nights'), Confidence = 0.301
+Rule: ('"Saudi Arabia',) ==> ('Air', 'Holiday"'), Confidence = 0.301
+Rule: ('"Other Eastern Europe',) ==> ('4-7  nights',), Confidence = 0.302
+Rule: ('"Nigeria',) ==> ('Holiday"',), Confidence = 0.302
+Rule: ('Air',) ==> ('1-3  nights',), Confidence = 0.302
+Rule: ('Holiday"',) ==> ('1-3  nights',), Confidence = 0.304
+Rule: ('"Norway',) ==> ('Holiday"',), Confidence = 0.304
+Rule: ('Air', 'Holiday"') ==> ('4-7  nights',), Confidence = 0.305
+Rule: ('"Canada', 'Air') ==> ('1-3  nights',), Confidence = 0.305
+Rule: ('"Switzerland',) ==> ('4-7  nights',), Confidence = 0.305
+Rule: ('"South Africa',) ==> ('VFR"', 'Air'), Confidence = 0.305
+Rule: ('15+  nights',) ==> ('Holiday"',), Confidence = 0.305
+Rule: ('Air', '"Switzerland') ==> ('4-7  nights',), Confidence = 0.305
+Rule: ('"Israel',) ==> ('4-7  nights',), Confidence = 0.305
+Rule: ('"Portugal',) ==> ('1-3  nights', 'Air'), Confidence = 0.306
+Rule: ('"Other Western Europe',) ==> ('VFR"', 'Air'), Confidence = 0.306
+Rule: ('Air', '"Malaysia') ==> ('VFR"',), Confidence = 0.306
+Rule: ('"Irish Republic',) ==> ('4-7  nights',), Confidence = 0.307
+Rule: ('"Nigeria',) ==> ('VFR"', 'Air'), Confidence = 0.307
+Rule: ('"Belgium',) ==> ('VFR"',), Confidence = 0.307
+Rule: ('"New Zealand',) ==> ('VFR"',), Confidence = 0.307
+Rule: ('Air',) ==> ('Holiday"',), Confidence = 0.307
+Rule: ('"Sweden', 'Air') ==> ('VFR"',), Confidence = 0.307
+Rule: ('Air', '"Israel') ==> ('VFR"',), Confidence = 0.308
+Rule: ('Air', '"Other Central & South America') ==> ('1-3  nights',), Confidence = 0.309
+Rule: ('"Germany',) ==> ('4-7  nights',), Confidence = 0.309
+Rule: ('"Other Asia',) ==> ('Air', 'Holiday"'), Confidence = 0.31
+Rule: ('Tunnel', '"France') ==> ('VFR"',), Confidence = 0.31
+Rule: ('"South Africa', 'Air') ==> ('Holiday"',), Confidence = 0.31
+Rule: ('VFR"', 'Tunnel') ==> ('4-7  nights',), Confidence = 0.31
+Rule: ('"Other Africa',) ==> ('VFR"',), Confidence = 0.311
+Rule: ('Air', '"Irish Republic') ==> ('VFR"',), Confidence = 0.311
+Rule: ('"USA',) ==> ('Holiday"',), Confidence = 0.311
+Rule: ('"Other Western Europe',) ==> ('4-7  nights',), Confidence = 0.311
+Rule: ('"Germany',) ==> ('Holiday"',), Confidence = 0.312
+Rule: ('"Russia', 'Air') ==> ('Holiday"',), Confidence = 0.312
+Rule: ('"Nigeria',) ==> ('VFR"',), Confidence = 0.312
+Rule: ('Sea', 'Holiday"') ==> ('4-7  nights',), Confidence = 0.312
+Rule: ('1-3  nights',) ==> ('Holiday"',), Confidence = 0.312
+Rule: ('"Spain', 'Air') ==> ('4-7  nights',), Confidence = 0.312
+Rule: ('"Netherlands',) ==> ('VFR"',), Confidence = 0.312
+Rule: ('Air', '"Israel') ==> ('Holiday"',), Confidence = 0.314
+Rule: ('"Belgium',) ==> ('4-7  nights',), Confidence = 0.314
+Rule: ('"Sweden',) ==> ('4-7  nights',), Confidence = 0.314
+Rule: ('"Denmark',) ==> ('VFR"',), Confidence = 0.314
+Rule: ('Air', '"Other Central & South America') ==> ('VFR"',), Confidence = 0.314
+Rule: ('"South Africa',) ==> ('VFR"',), Confidence = 0.315
+Rule: ('"Other Eastern Europe', 'Air') ==> ('VFR"',), Confidence = 0.315
+Rule: ('"Poland',) ==> ('4-7  nights',), Confidence = 0.315
+Rule: ('"Japan',) ==> ('1-3  nights',), Confidence = 0.316
+Rule: ('Air', '"Nigeria') ==> ('VFR"',), Confidence = 0.316
+Rule: ('"Saudi Arabia', 'Air') ==> ('Holiday"',), Confidence = 0.317
+Rule: ('15+  nights',) ==> ('VFR"', 'Air'), Confidence = 0.317
+Rule: ('Air', '"Brazil') ==> ('Holiday"',), Confidence = 0.317
+Rule: ('"Other Western Europe', 'Air') ==> ('4-7  nights',), Confidence = 0.317
+Rule: ('"Russia', 'Air') ==> ('1-3  nights',), Confidence = 0.317
+Rule: ('"USA', 'Holiday"') ==> ('Tunnel',), Confidence = 0.317
+Rule: ('"Brazil',) ==> ('1-3  nights',), Confidence = 0.318
+Rule: ('"Sweden', 'Air') ==> ('4-7  nights',), Confidence = 0.318
+Rule: ('"Poland',) ==> ('VFR"',), Confidence = 0.318
+Rule: ('Holiday"',) ==> ('4-7  nights',), Confidence = 0.319
+Rule: ('"Italy',) ==> ('1-3  nights',), Confidence = 0.319
+Rule: ('Air', '"France') ==> ('1-3  nights',), Confidence = 0.319
+Rule: ('"China',) ==> ('Holiday"',), Confidence = 0.32
+Rule: ('"Other Eastern Europe', 'Air') ==> ('1-3  nights',), Confidence = 0.32
+Rule: ('"Russia',) ==> ('1-3  nights',), Confidence = 0.32
+Rule: ('"United Arab Emirates',) ==> ('Holiday"',), Confidence = 0.32
+Rule: ('Air', '4-7  nights') ==> ('Holiday"',), Confidence = 0.32
+Rule: ('Air', '"Irish Republic') ==> ('4-7  nights',), Confidence = 0.321
+Rule: ('"Netherlands',) ==> ('Holiday"',), Confidence = 0.322
+Rule: ('VFR"', '"France') ==> ('Sea',), Confidence = 0.322
+Rule: ('"Other Western Europe', 'Air') ==> ('VFR"',), Confidence = 0.323
+Rule: ('"Other Africa', 'Air') ==> ('VFR"',), Confidence = 0.323
+Rule: ('"Sweden',) ==> ('VFR"',), Confidence = 0.324
+Rule: ('"South Africa',) ==> ('Holiday"',), Confidence = 0.324
+Rule: ('"France',) ==> ('VFR"',), Confidence = 0.325
+Rule: ('"Russia',) ==> ('Holiday"',), Confidence = 0.325
+Rule: ('"South Africa', 'Air') ==> ('VFR"',), Confidence = 0.325
+Rule: ('"Israel',) ==> ('VFR"',), Confidence = 0.325
+Rule: ('1-3  nights', '"Netherlands') ==> ('Tunnel',), Confidence = 0.326
+Rule: ('"Portugal',) ==> ('VFR"',), Confidence = 0.327
+Rule: ('"Other Western Europe',) ==> ('1-3  nights', 'Air'), Confidence = 0.327
+Rule: ('"Canada',) ==> ('1-3  nights',), Confidence = 0.327
+Rule: ('Tunnel',) ==> ('4-7  nights',), Confidence = 0.327
+Rule: ('Business"',) ==> ('4-7  nights',), Confidence = 0.327
+Rule: ('"Finland',) ==> ('Air', '4-7  nights'), Confidence = 0.327
+Rule: ('"Other Middle East',) ==> ('VFR"',), Confidence = 0.327
+Rule: ('"Mexico',) ==> ('Air', 'Holiday"'), Confidence = 0.328
+Rule: ('"Argentina',) ==> ('1-3  nights',), Confidence = 0.328
+Rule: ('Air', '"Singapore') ==> ('Holiday"',), Confidence = 0.328
+Rule: ('1-3  nights', '"Belgium') ==> ('Air',), Confidence = 0.329
+Rule: ('"Austria',) ==> ('Air', '4-7  nights'), Confidence = 0.33
+Rule: ('Air', '"Israel') ==> ('1-3  nights',), Confidence = 0.33
+Rule: ('Air', '"Netherlands') ==> ('4-7  nights',), Confidence = 0.33
+Rule: ('"Israel',) ==> ('Holiday"',), Confidence = 0.33
+Rule: ('Air', '8-14 nights') ==> ('VFR"',), Confidence = 0.33
+Rule: ('"Switzerland',) ==> ('Holiday"',), Confidence = 0.331
+Rule: ('"Romania',) ==> ('VFR"',), Confidence = 0.331
+Rule: ('"Norway',) ==> ('Air', '4-7  nights'), Confidence = 0.331
+Rule: ('Air', '"Other Asia') ==> ('Holiday"',), Confidence = 0.332
+Rule: ('"Finland',) ==> ('Holiday"',), Confidence = 0.333
+Rule: ('"Other Middle East',) ==> ('4-7  nights',), Confidence = 0.333
+Rule: ('"Hungary',) ==> ('Business"',), Confidence = 0.333
+Rule: ('VFR"', 'Tunnel') ==> ('1-3  nights',), Confidence = 0.333
+Rule: ('"Netherlands',) ==> ('4-7  nights',), Confidence = 0.334
+Rule: ('VFR"', 'Sea') ==> ('4-7  nights',), Confidence = 0.334
+Rule: ('"Saudi Arabia',) ==> ('Holiday"',), Confidence = 0.335
+Rule: ('"Israel',) ==> ('1-3  nights',), Confidence = 0.335
+Rule: ('"Other Western Europe',) ==> ('VFR"',), Confidence = 0.337
+Rule: ('"Hong Kong',) ==> ('Holiday"',), Confidence = 0.337
+Rule: ('"Finland', 'Air') ==> ('4-7  nights',), Confidence = 0.338
+Rule: ('"Sweden',) ==> ('1-3  nights', 'Air'), Confidence = 0.338
+Rule: ('Air', '"Malaysia') ==> ('Holiday"',), Confidence = 0.339
+Rule: ('VFR"', '"France') ==> ('Air',), Confidence = 0.339
+Rule: ('VFR"', '"France') ==> ('Tunnel',), Confidence = 0.339
+Rule: ('"Czech Republic',) ==> ('4-7  nights',), Confidence = 0.339
+Rule: ('Air', 'Business"') ==> ('4-7  nights',), Confidence = 0.339
+Rule: ('"Finland',) ==> ('4-7  nights',), Confidence = 0.34
+Rule: ('15+  nights', 'Tunnel') ==> ('Holiday"',), Confidence = 0.34
+Rule: ('"Belgium',) ==> ('Holiday"',), Confidence = 0.34
+Rule: ('8-14 nights',) ==> ('VFR"',), Confidence = 0.34
+Rule: ('"Austria',) ==> ('1-3  nights', 'Air'), Confidence = 0.341
+Rule: ('"Norway', 'Air') ==> ('4-7  nights',), Confidence = 0.341
+Rule: ('"Other Eastern Europe',) ==> ('Business"',), Confidence = 0.341
+Rule: ('"South Korea',) ==> ('1-3  nights',), Confidence = 0.342
+Rule: ('"India',) ==> ('Holiday"',), Confidence = 0.342
+Rule: ('"Norway',) ==> ('4-7  nights',), Confidence = 0.343
+Rule: ('"France',) ==> ('1-3  nights',), Confidence = 0.343
+Rule: ('"Denmark',) ==> ('Air', '4-7  nights'), Confidence = 0.343
+Rule: ('"Germany',) ==> ('1-3  nights',), Confidence = 0.343
+Rule: ('Air', '"New Zealand') ==> ('Holiday"',), Confidence = 0.343
+Rule: ('"Other Western Europe', 'Air') ==> ('1-3  nights',), Confidence = 0.344
+Rule: ('"Argentina',) ==> ('Air', 'Holiday"'), Confidence = 0.344
+Rule: ('"Poland', 'Air') ==> ('VFR"',), Confidence = 0.344
+Rule: ('"Czech Republic',) ==> ('1-3  nights', 'Air'), Confidence = 0.345
+Rule: ('"Other Central & South America',) ==> ('1-3  nights',), Confidence = 0.345
+Rule: ('Tunnel', '"France') ==> ('1-3  nights',), Confidence = 0.345
+Rule: ('"Hungary',) ==> ('4-7  nights',), Confidence = 0.346
+Rule: ('"Poland',) ==> ('Business"',), Confidence = 0.346
+Rule: ('Air', 'Business"') ==> ('1-3  nights',), Confidence = 0.346
+Rule: ('"Other Western Europe',) ==> ('1-3  nights',), Confidence = 0.347
+Rule: ('"Switzerland',) ==> ('1-3  nights',), Confidence = 0.347
+Rule: ('"Turkey',) ==> ('1-3  nights',), Confidence = 0.348
+Rule: ('Air', '8-14 nights') ==> ('Holiday"',), Confidence = 0.348
+Rule: ('Air', '"New Zealand') ==> ('VFR"',), Confidence = 0.349
+Rule: ('"Spain',) ==> ('1-3  nights',), Confidence = 0.351
+Rule: ('"Greece',) ==> ('VFR"', 'Air'), Confidence = 0.351
+Rule: ('"Hungary',) ==> ('1-3  nights', 'Air'), Confidence = 0.352
+Rule: ('1-3  nights', 'Sea') ==> ('Business"',), Confidence = 0.352
+Rule: ('"Austria',) ==> ('Holiday"',), Confidence = 0.352
+Rule: ('15+  nights', 'Tunnel') ==> ('VFR"',), Confidence = 0.353
+Rule: ('Air', '"Switzerland') ==> ('1-3  nights',), Confidence = 0.353
+Rule: ('Air', '"Romania') ==> ('VFR"',), Confidence = 0.353
+Rule: ('"Other Central & South America',) ==> ('Holiday"',), Confidence = 0.354
+Rule: ('"Japan',) ==> ('Holiday"',), Confidence = 0.355
+Rule: ('Air', '"Portugal') ==> ('VFR"',), Confidence = 0.355
+Rule: ('"France',) ==> ('Tunnel',), Confidence = 0.356
+Rule: ('"Czech Republic',) ==> ('Business"',), Confidence = 0.356
+Rule: ('1-3  nights', '"USA') ==> ('Tunnel',), Confidence = 0.357
+Rule: ('"Greece',) ==> ('VFR"',), Confidence = 0.358
+Rule: ('"Sweden',) ==> ('1-3  nights',), Confidence = 0.358
+Rule: ('1-3  nights', '"France') ==> ('Tunnel',), Confidence = 0.358
+Rule: ('15+  nights', 'Sea') ==> ('VFR"',), Confidence = 0.358
+Rule: ('Air', '"Romania') ==> ('1-3  nights',), Confidence = 0.359
+Rule: ('"Sweden', 'Air') ==> ('1-3  nights',), Confidence = 0.359
+Rule: ('4-7  nights', '"France') ==> ('Tunnel',), Confidence = 0.36
+Rule: ('"Poland', 'Air') ==> ('1-3  nights',), Confidence = 0.361
+Rule: ('Air', '"Portugal') ==> ('1-3  nights',), Confidence = 0.361
+Rule: ('"Other Asia',) ==> ('Holiday"',), Confidence = 0.362
+Rule: ('"Kuwait',) ==> ('Air', 'Holiday"'), Confidence = 0.363
+Rule: ('Tunnel', '"USA') ==> ('Holiday"',), Confidence = 0.363
+Rule: ('1-3  nights', '"France') ==> ('Air',), Confidence = 0.363
+Rule: ('4-7  nights',) ==> ('Holiday"',), Confidence = 0.363
+Rule: ('"Austria',) ==> ('4-7  nights',), Confidence = 0.364
+Rule: ('"Greece',) ==> ('1-3  nights', 'Air'), Confidence = 0.364
+Rule: ('15+  nights',) ==> ('VFR"',), Confidence = 0.366
+Rule: ('15+  nights', 'Air') ==> ('VFR"',), Confidence = 0.368
+Rule: ('Air', '"Greece') ==> ('VFR"',), Confidence = 0.368
+Rule: ('"Irish Republic',) ==> ('VFR"',), Confidence = 0.368
+Rule: ('"Norway',) ==> ('1-3  nights', 'Air'), Confidence = 0.37
+Rule: ('Holiday"', '"France') ==> ('Air',), Confidence = 0.371
+Rule: ('"Qatar',) ==> ('Air', 'Holiday"'), Confidence = 0.372
+Rule: ('"Other Eastern Europe',) ==> ('1-3  nights',), Confidence = 0.373
+Rule: ('8-14 nights',) ==> ('Holiday"',), Confidence = 0.373
+Rule: ('Air', '"Netherlands') ==> ('1-3  nights',), Confidence = 0.373
+Rule: ('8-14 nights', 'Tunnel') ==> ('VFR"',), Confidence = 0.375
+Rule: ('Air', '"Denmark') ==> ('4-7  nights',), Confidence = 0.376
+Rule: ('Sea', '"France') ==> ('1-3  nights',), Confidence = 0.376
+Rule: ('Tunnel', 'Holiday"') ==> ('1-3  nights',), Confidence = 0.376
+Rule: ('Tunnel', '"USA') ==> ('1-3  nights',), Confidence = 0.377
+Rule: ('"Greece',) ==> ('1-3  nights',), Confidence = 0.377
+Rule: ('"Denmark',) ==> ('4-7  nights',), Confidence = 0.378
+Rule: ('4-7  nights', '"France') ==> ('Air',), Confidence = 0.378
+Rule: ('Air', '"Irish Republic') ==> ('1-3  nights',), Confidence = 0.378
+Rule: ('Air', '"Austria') ==> ('4-7  nights',), Confidence = 0.379
+Rule: ('"Poland',) ==> ('1-3  nights',), Confidence = 0.381
+Rule: ('"Austria',) ==> ('1-3  nights',), Confidence = 0.381
+Rule: ('"Norway', 'Air') ==> ('1-3  nights',), Confidence = 0.381
+Rule: ('"Singapore',) ==> ('Holiday"',), Confidence = 0.381
+Rule: ('Tunnel', 'Holiday"') ==> ('4-7  nights',), Confidence = 0.381
+Rule: ('1-3  nights', '"Netherlands') ==> ('Air',), Confidence = 0.381
+Rule: ('Air', '"Greece') ==> ('1-3  nights',), Confidence = 0.382
+Rule: ('"Finland',) ==> ('1-3  nights', 'Air'), Confidence = 0.383
+Rule: ('"Kuwait', 'Air') ==> ('Holiday"',), Confidence = 0.383
+Rule: ('"Denmark',) ==> ('1-3  nights', 'Air'), Confidence = 0.384
+Rule: ('"Mexico',) ==> ('1-3  nights',), Confidence = 0.385
+Rule: ('"Norway',) ==> ('1-3  nights',), Confidence = 0.387
+Rule: ('"Irish Republic',) ==> ('1-3  nights',), Confidence = 0.39
+Rule: ('"France',) ==> ('Air',), Confidence = 0.39
+Rule: ('Air', '"Austria') ==> ('1-3  nights',), Confidence = 0.392
+Rule: ('Air', '"South Korea') ==> ('Holiday"',), Confidence = 0.392
+Rule: ('"Malaysia',) ==> ('Holiday"',), Confidence = 0.393
+Rule: ('1-3  nights', 'Sea') ==> ('Holiday"',), Confidence = 0.395
+Rule: ('"Finland', 'Air') ==> ('1-3  nights',), Confidence = 0.395
+Rule: ('"Finland',) ==> ('1-3  nights',), Confidence = 0.395
+Rule: ('Sea', 'Holiday"') ==> ('1-3  nights',), Confidence = 0.398
+Rule: ('"Kuwait',) ==> ('Holiday"',), Confidence = 0.398
+Rule: ('"Australia', 'Holiday"') ==> ('Air',), Confidence = 0.398
+Rule: ('"Portugal',) ==> ('1-3  nights',), Confidence = 0.398
+Rule: ('"Romania',) ==> ('1-3  nights',), Confidence = 0.398
+Rule: ('Air', '"Qatar') ==> ('Holiday"',), Confidence = 0.399
+Rule: ('"Canada',) ==> ('Holiday"',), Confidence = 0.399
+Rule: ('Business"',) ==> ('1-3  nights',), Confidence = 0.401
+Rule: ('8-14 nights', 'Sea') ==> ('VFR"',), Confidence = 0.404
+Rule: ('"Qatar',) ==> ('Holiday"',), Confidence = 0.405
+Rule: ('"Germany', 'Holiday"') ==> ('Air',), Confidence = 0.405
+Rule: ('"Denmark',) ==> ('1-3  nights',), Confidence = 0.407
+Rule: ('"USA', 'Holiday"') ==> ('Air',), Confidence = 0.407
+Rule: ('1-3  nights', '"Belgium') ==> ('Tunnel',), Confidence = 0.41
+Rule: ('Sea', '"France') ==> ('VFR"',), Confidence = 0.411
+Rule: ('"Bulgaria',) ==> ('1-3  nights',), Confidence = 0.414
+Rule: ('1-3  nights', 'Tunnel') ==> ('Holiday"',), Confidence = 0.417
+Rule: ('Tunnel',) ==> ('1-3  nights',), Confidence = 0.418
+Rule: ('Air', '"Denmark') ==> ('1-3  nights',), Confidence = 0.42
+Rule: ('"Australia',) ==> ('Holiday"',), Confidence = 0.421
+Rule: ('Air', '"Mexico') ==> ('Holiday"',), Confidence = 0.422
+Rule: ('1-3  nights', '"Germany') ==> ('Air',), Confidence = 0.429
+Rule: ('Sea',) ==> ('Holiday"',), Confidence = 0.432
+Rule: ('Sea',) ==> ('1-3  nights',), Confidence = 0.435
+Rule: ('"Netherlands',) ==> ('1-3  nights',), Confidence = 0.435
+Rule: ('4-7  nights', '"Netherlands') ==> ('Air',), Confidence = 0.439
+Rule: ('"Brazil',) ==> ('Holiday"',), Confidence = 0.442
+Rule: ('Sea', '"Netherlands') ==> ('1-3  nights',), Confidence = 0.442
+Rule: ('VFR"', '"Germany') ==> ('Air',), Confidence = 0.444
+Rule: ('"Netherlands',) ==> ('Air',), Confidence = 0.445
+Rule: ('Air', '"Czech Republic') ==> ('1-3  nights',), Confidence = 0.449
+Rule: ('4-7  nights', 'Sea') ==> ('Holiday"',), Confidence = 0.45
+Rule: ('"New Zealand',) ==> ('Holiday"',), Confidence = 0.452
+Rule: ('Study"',) ==> ('15+  nights', 'Air'), Confidence = 0.453
+Rule: ('"Germany', '4-7  nights') ==> ('Air',), Confidence = 0.456
+Rule: ('Miscellaneous"',) ==> ('1-3  nights', 'Air'), Confidence = 0.456
+Rule: ('"Czech Republic',) ==> ('1-3  nights',), Confidence = 0.458
+Rule: ('"Hungary',) ==> ('1-3  nights',), Confidence = 0.459
+Rule: ('15+  nights', 'Sea') ==> ('Holiday"',), Confidence = 0.459
+Rule: ('Tunnel',) ==> ('Holiday"',), Confidence = 0.465
+Rule: ('"Belgium', 'Tunnel') ==> ('1-3  nights',), Confidence = 0.465
+Rule: ('"Hungary', 'Air') ==> ('1-3  nights',), Confidence = 0.467
+Rule: ('"Belgium',) ==> ('Tunnel',), Confidence = 0.469
+Rule: ('1-3  nights', '"USA') ==> ('Air',), Confidence = 0.474
+Rule: ('Air', '"Argentina') ==> ('Holiday"',), Confidence = 0.477
+Rule: ('8-14 nights', 'Sea') ==> ('Holiday"',), Confidence = 0.48
+Rule: ('Air', 'Study"') ==> ('15+  nights',), Confidence = 0.496
+Rule: ('"Indonesia',) ==> ('Holiday"',), Confidence = 0.5
+Rule: ('Study"',) ==> ('15+  nights',), Confidence = 0.502
+Rule: ('"Germany',) ==> ('Air',), Confidence = 0.503
+Rule: ('8-14 nights', 'Tunnel') ==> ('Holiday"',), Confidence = 0.504
+Rule: ('"South Korea',) ==> ('Holiday"',), Confidence = 0.51
+Rule: ('Miscellaneous"', 'Air') ==> ('1-3  nights',), Confidence = 0.515
+Rule: ('"Mexico',) ==> ('Holiday"',), Confidence = 0.523
+Rule: ('"Belgium',) ==> ('1-3  nights',), Confidence = 0.531
+Rule: ('Tunnel', '"Netherlands') ==> ('1-3  nights',), Confidence = 0.532
+Rule: ('Miscellaneous"',) ==> ('1-3  nights',), Confidence = 0.535
+Rule: ('"Brazil', 'Holiday"') ==> ('Air',), Confidence = 0.537
+Rule: ('4-7  nights', 'Tunnel') ==> ('Holiday"',), Confidence = 0.542
+Rule: ('"Canada', 'Holiday"') ==> ('Air',), Confidence = 0.549
+Rule: ('"New Zealand', 'Holiday"') ==> ('Air',), Confidence = 0.553
+Rule: ('"Germany', '8-14 nights') ==> ('Air',), Confidence = 0.556
+Rule: ('4-7  nights', '"USA') ==> ('Air',), Confidence = 0.556
+Rule: ('"Germany', 'Business"') ==> ('Air',), Confidence = 0.56
+Rule: ('"Luxembourg',) ==> ('1-3  nights',), Confidence = 0.564
+Rule: ('"Chile',) ==> ('Holiday"',), Confidence = 0.567
+Rule: ('"Taiwan',) ==> ('Holiday"',), Confidence = 0.569
+Rule: ('1-3  nights', '"Australia') ==> ('Air',), Confidence = 0.571
+Rule: ('1-3  nights', '"Romania') ==> ('Air',), Confidence = 0.575
+Rule: ('Business"', '"USA') ==> ('Air',), Confidence = 0.576
+Rule: ('"Australia', '4-7  nights') ==> ('Air',), Confidence = 0.578
+Rule: ('"South Korea', 'Holiday"') ==> ('Air',), Confidence = 0.583
+Rule: ('"Argentina', 'Holiday"') ==> ('Air',), Confidence = 0.585
+Rule: ('VFR"', '"Irish Republic') ==> ('Air',), Confidence = 0.588
+Rule: ('Business"', 'Tunnel') ==> ('1-3  nights',), Confidence = 0.589
+Rule: ('"Argentina',) ==> ('Holiday"',), Confidence = 0.589
+Rule: ('"USA',) ==> ('Air',), Confidence = 0.59
+Rule: ('1-3  nights', '"Poland') ==> ('Air',), Confidence = 0.591
+Rule: ('VFR"', '"USA') ==> ('Air',), Confidence = 0.596
+Rule: ('"Australia',) ==> ('Air',), Confidence = 0.603
+Rule: ('"India', 'Holiday"') ==> ('Air',), Confidence = 0.604
+Rule: ('Business"', 'Sea') ==> ('1-3  nights',), Confidence = 0.612
+Rule: ('"Poland',) ==> ('Air',), Confidence = 0.623
+Rule: ('"Australia', '8-14 nights') ==> ('Air',), Confidence = 0.624
+Rule: ('1-3  nights', 'Holiday"') ==> ('Air',), Confidence = 0.626
+Rule: ('"Mexico', 'Holiday"') ==> ('Air',), Confidence = 0.626
+Rule: ('1-3  nights', '"Spain') ==> ('Air',), Confidence = 0.63
+Rule: ('"Belgium', 'Air') ==> ('1-3  nights',), Confidence = 0.639
+Rule: ('"Romania',) ==> ('Air',), Confidence = 0.639
+Rule: ('VFR"', '"Australia') ==> ('Air',), Confidence = 0.642
+Rule: ('1-3  nights', '"Brazil') ==> ('Air',), Confidence = 0.644
+Rule: ('8-14 nights', '"USA') ==> ('Air',), Confidence = 0.651
+Rule: ('15+  nights', '"Australia') ==> ('Air',), Confidence = 0.652
+Rule: ('Miscellaneous"', 'Tunnel') ==> ('1-3  nights',), Confidence = 0.653
+Rule: ('1-3  nights', '"Other Eastern Europe') ==> ('Air',), Confidence = 0.663
+Rule: ('4-7  nights', 'Holiday"') ==> ('Air',), Confidence = 0.674
+Rule: ('VFR"', '"Poland') ==> ('Air',), Confidence = 0.674
+Rule: ('1-3  nights', '"Irish Republic') ==> ('Air',), Confidence = 0.676
+Rule: ('Holiday"', '"Other Central & South America') ==> ('Air',), Confidence = 0.679
+Rule: ('1-3  nights', '"Canada') ==> ('Air',), Confidence = 0.68
+Rule: ('1-3  nights', 'Business"') ==> ('Air',), Confidence = 0.68
+Rule: ('VFR"', '"Romania') ==> ('Air',), Confidence = 0.682
+Rule: ('"Canada', '4-7  nights') ==> ('Air',), Confidence = 0.682
+Rule: ('"Irish Republic',) ==> ('Air',), Confidence = 0.697
+Rule: ('1-3  nights', '"India') ==> ('Air',), Confidence = 0.7
+Rule: ('4-7  nights', '"Brazil') ==> ('Air',), Confidence = 0.701
+Rule: ('Holiday"',) ==> ('Air',), Confidence = 0.705
+Rule: ('"Switzerland', 'Holiday"') ==> ('Air',), Confidence = 0.705
+Rule: ('1-3  nights',) ==> ('Air',), Confidence = 0.713
+Rule: ('"Argentina',) ==> ('Air',), Confidence = 0.722
+Rule: ('15+  nights', '"USA') ==> ('Air',), Confidence = 0.727
+Rule: ('"New Zealand',) ==> ('Air',), Confidence = 0.728
+Rule: ('"Japan', 'Holiday"') ==> ('Air',), Confidence = 0.728
+Rule: ('"Canada',) ==> ('Air',), Confidence = 0.729
+Rule: ('4-7  nights', '"Irish Republic') ==> ('Air',), Confidence = 0.729
+Rule: ('"Malaysia', 'Holiday"') ==> ('Air',), Confidence = 0.733
+Rule: ('1-3  nights', '"Other Central & South America') ==> ('Air',), Confidence = 0.747
+Rule: ('"Brazil',) ==> ('Air',), Confidence = 0.748
+Rule: ('Miscellaneous"', 'Sea') ==> ('1-3  nights',), Confidence = 0.75
+Rule: ('1-3  nights', 'VFR"') ==> ('Air',), Confidence = 0.753
+Rule: ('1-3  nights', '"Czech Republic') ==> ('Air',), Confidence = 0.753
+Rule: ('"Other Eastern Europe', '4-7  nights') ==> ('Air',), Confidence = 0.753
+Rule: ('"Italy', 'Holiday"') ==> ('Air',), Confidence = 0.753
+Rule: ('"Hungary',) ==> ('Air',), Confidence = 0.755
+Rule: ('"South Korea',) ==> ('Air',), Confidence = 0.757
+Rule: ('4-7  nights',) ==> ('Air',), Confidence = 0.765
+Rule: ('1-3  nights', '"Hungary') ==> ('Air',), Confidence = 0.767
+Rule: ('"Czech Republic',) ==> ('Air',), Confidence = 0.768
+Rule: ('1-3  nights', '"Portugal') ==> ('Air',), Confidence = 0.769
+Rule: ('"Singapore', 'Holiday"') ==> ('Air',), Confidence = 0.771
+Rule: ('"Other Eastern Europe',) ==> ('Air',), Confidence = 0.773
+Rule: ('"Canada', '8-14 nights') ==> ('Air',), Confidence = 0.775
+Rule: ('VFR"', '4-7  nights') ==> ('Air',), Confidence = 0.775
+Rule: ('"Mexico',) ==> ('Air',), Confidence = 0.776
+Rule: ('Holiday"', '"China') ==> ('Air',), Confidence = 0.776
+Rule: ('1-3  nights', '"Italy') ==> ('Air',), Confidence = 0.778
+Rule: ('"Spain', 'Holiday"') ==> ('Air',), Confidence = 0.778
+Rule: ('8-14 nights', 'Holiday"') ==> ('Air',), Confidence = 0.778
+Rule: ('"Bulgaria',) ==> ('Air',), Confidence = 0.779
+Rule: ('"Spain',) ==> ('Air',), Confidence = 0.779
+Rule: ('"Hong Kong', 'Holiday"') ==> ('Air',), Confidence = 0.78
+Rule: ('4-7  nights', '"India') ==> ('Air',), Confidence = 0.78
+Rule: ('Miscellaneous"', '"USA') ==> ('Air',), Confidence = 0.785
+Rule: ('Business"',) ==> ('Air',), Confidence = 0.787
+Rule: ('"Chile',) ==> ('Air',), Confidence = 0.788
+Rule: ('VFR"', '"Switzerland') ==> ('Air',), Confidence = 0.789
+Rule: ('VFR"',) ==> ('Air',), Confidence = 0.797
+Rule: ('VFR"', '"Canada') ==> ('Air',), Confidence = 0.798
+Rule: ('"Switzerland',) ==> ('Air',), Confidence = 0.805
+Rule: ('1-3  nights', '"Japan') ==> ('Air',), Confidence = 0.806
+Rule: ('4-7  nights', '"Switzerland') ==> ('Air',), Confidence = 0.806
+Rule: ('VFR"', '8-14 nights') ==> ('Air',), Confidence = 0.809
+Rule: ('VFR"', '"Spain') ==> ('Air',), Confidence = 0.815
+Rule: ('Business"', '4-7  nights') ==> ('Air',), Confidence = 0.816
+Rule: ('1-3  nights', '"Switzerland') ==> ('Air',), Confidence = 0.817
+Rule: ('"Japan', '4-7  nights') ==> ('Air',), Confidence = 0.818
+Rule: ('15+  nights', 'Holiday"') ==> ('Air',), Confidence = 0.819
+Rule: ('"Luxembourg',) ==> ('Air',), Confidence = 0.822
+Rule: ('"India',) ==> ('Air',), Confidence = 0.823
+Rule: ('4-7  nights', '"Italy') ==> ('Air',), Confidence = 0.823
+Rule: ('VFR"', '"New Zealand') ==> ('Air',), Confidence = 0.829
+Rule: ('"Taiwan',) ==> ('Air',), Confidence = 0.829
+Rule: ('4-7  nights', '"China') ==> ('Air',), Confidence = 0.831
+Rule: ('8-14 nights',) ==> ('Air',), Confidence = 0.832
+Rule: ('"Spain', '4-7  nights') ==> ('Air',), Confidence = 0.833
+Rule: ('"Other Central & South America',) ==> ('Air',), Confidence = 0.834
+Rule: ('"United Arab Emirates', 'Holiday"') ==> ('Air',), Confidence = 0.84
+Rule: ('"Italy',) ==> ('Air',), Confidence = 0.84
+Rule: ('"Australia', 'Business"') ==> ('Air',), Confidence = 0.842
+Rule: ('"Portugal',) ==> ('Air',), Confidence = 0.847
+Rule: ('"Malaysia',) ==> ('Air',), Confidence = 0.849
+Rule: ('1-3  nights', 'Miscellaneous"') ==> ('Air',), Confidence = 0.853
+Rule: ('"Other Asia', 'Holiday"') ==> ('Air',), Confidence = 0.855
+Rule: ('VFR"', '"Italy') ==> ('Air',), Confidence = 0.857
+Rule: ('4-7  nights', '"Malaysia') ==> ('Air',), Confidence = 0.859
+Rule: ('VFR"', '"Other Eastern Europe') ==> ('Air',), Confidence = 0.861
+Rule: ('15+  nights',) ==> ('Air',), Confidence = 0.862
+Rule: ('VFR"', '"Israel') ==> ('Air',), Confidence = 0.864
+Rule: ('15+  nights', 'VFR"') ==> ('Air',), Confidence = 0.866
+Rule: ('"Israel', 'Holiday"') ==> ('Air',), Confidence = 0.866
+Rule: ('1-3  nights', '"China') ==> ('Air',), Confidence = 0.866
+Rule: ('"Austria',) ==> ('Air',), Confidence = 0.869
+Rule: ('1-3  nights', '"Singapore') ==> ('Air',), Confidence = 0.871
+Rule: ('VFR"', '"Malaysia') ==> ('Air',), Confidence = 0.877
+Rule: ('4-7  nights', '"Hong Kong') ==> ('Air',), Confidence = 0.879
+Rule: ('"Japan',) ==> ('Air',), Confidence = 0.882
+Rule: ('"Canada', 'Business"') ==> ('Air',), Confidence = 0.885
+Rule: ('Miscellaneous"',) ==> ('Air',), Confidence = 0.887
+Rule: ('"Israel', '4-7  nights') ==> ('Air',), Confidence = 0.887
+Rule: ('1-3  nights', '"United Arab Emirates') ==> ('Air',), Confidence = 0.887
+Rule: ('15+  nights', 'Business"') ==> ('Air',), Confidence = 0.888
+Rule: ('"Other Eastern Europe', 'Holiday"') ==> ('Air',), Confidence = 0.889
+Rule: ('8-14 nights', '"Hong Kong') ==> ('Air',), Confidence = 0.891
+Rule: ('VFR"', '"India') ==> ('Air',), Confidence = 0.892
+Rule: ('"Russia', 'Holiday"') ==> ('Air',), Confidence = 0.892
+Rule: ('"Sweden', 'VFR"') ==> ('Air',), Confidence = 0.894
+Rule: ('"Singapore',) ==> ('Air',), Confidence = 0.894
+Rule: ('"China',) ==> ('Air',), Confidence = 0.895
+Rule: ('1-3  nights', '"Austria') ==> ('Air',), Confidence = 0.896
+Rule: ('1-3  nights', '"Hong Kong') ==> ('Air',), Confidence = 0.896
+Rule: ('1-3  nights', '"Israel') ==> ('Air',), Confidence = 0.897
+Rule: ('"Hong Kong',) ==> ('Air',), Confidence = 0.897
+Rule: ('"South Africa', 'Holiday"') ==> ('Air',), Confidence = 0.899
+Rule: ('"Saudi Arabia', 'Holiday"') ==> ('Air',), Confidence = 0.9
+Rule: ('"United Arab Emirates', '4-7  nights') ==> ('Air',), Confidence = 0.9
+Rule: ('15+  nights', 'Study"') ==> ('Air',), Confidence = 0.901
+Rule: ('15+  nights', '"Spain') ==> ('Air',), Confidence = 0.902
+Rule: ('15+  nights', 'Miscellaneous"') ==> ('Air',), Confidence = 0.903
+Rule: ('4-7  nights', '"Austria') ==> ('Air',), Confidence = 0.906
+Rule: ('1-3  nights', '"South Africa') ==> ('Air',), Confidence = 0.906
+Rule: ('4-7  nights', '"Denmark') ==> ('Air',), Confidence = 0.908
+Rule: ('VFR"', '"Other Western Europe') ==> ('Air',), Confidence = 0.909
+Rule: ('VFR"', '"Other Central & South America') ==> ('Air',), Confidence = 0.909
+Rule: ('"Israel',) ==> ('Air',), Confidence = 0.911
+Rule: ('"Kuwait', 'Holiday"') ==> ('Air',), Confidence = 0.912
+Rule: ('Study"',) ==> ('Air',), Confidence = 0.912
+Rule: ('"Denmark',) ==> ('Air',), Confidence = 0.913
+Rule: ('Miscellaneous"', '4-7  nights') ==> ('Air',), Confidence = 0.914
+Rule: ('Business"', '"China') ==> ('Air',), Confidence = 0.915
+Rule: ('8-14 nights', 'Study"') ==> ('Air',), Confidence = 0.916
+Rule: ('"Qatar', 'Holiday"') ==> ('Air',), Confidence = 0.917
+Rule: ('"Turkey',) ==> ('Air',), Confidence = 0.918
+Rule: ('15+  nights', '"India') ==> ('Air',), Confidence = 0.919
+Rule: ('Business"', '8-14 nights') ==> ('Air',), Confidence = 0.92
+Rule: ('"United Arab Emirates',) ==> ('Air',), Confidence = 0.921
+Rule: ('VFR"', '"Portugal') ==> ('Air',), Confidence = 0.922
+Rule: ('"Russia', '1-3  nights') ==> ('Air',), Confidence = 0.922
+Rule: ('VFR"', '"Hong Kong') ==> ('Air',), Confidence = 0.928
+Rule: ('"Russia',) ==> ('Air',), Confidence = 0.93
+Rule: ('"Other Africa', '4-7  nights') ==> ('Air',), Confidence = 0.931
+Rule: ('Business"', '"India') ==> ('Air',), Confidence = 0.932
+Rule: ('"Other Africa',) ==> ('Air',), Confidence = 0.932
+Rule: ('"Qatar',) ==> ('Air',), Confidence = 0.932
+Rule: ('"Other Asia',) ==> ('Air',), Confidence = 0.933
+Rule: ('15+  nights', '"China') ==> ('Air',), Confidence = 0.934
+Rule: ('Business"', '"United Arab Emirates') ==> ('Air',), Confidence = 0.935
+Rule: ('8-14 nights', '"India') ==> ('Air',), Confidence = 0.938
+Rule: ('"South Africa',) ==> ('Air',), Confidence = 0.939
+Rule: ('1-3  nights', '"Other Western Europe') ==> ('Air',), Confidence = 0.941
+Rule: ('"Sweden',) ==> ('Air',), Confidence = 0.941
+Rule: ('1-3  nights', '"Denmark') ==> ('Air',), Confidence = 0.943
+Rule: ('"Indonesia',) ==> ('Air',), Confidence = 0.943
+Rule: ('4-7  nights', 'Study"') ==> ('Air',), Confidence = 0.944
+Rule: ('"Sweden', '1-3  nights') ==> ('Air',), Confidence = 0.945
+Rule: ('"Kuwait',) ==> ('Air',), Confidence = 0.947
+Rule: ('"South Africa', '4-7  nights') ==> ('Air',), Confidence = 0.948
+Rule: ('"United Arab Emirates', '8-14 nights') ==> ('Air',), Confidence = 0.948
+Rule: ('"Other Western Europe',) ==> ('Air',), Confidence = 0.949
+Rule: ('"Saudi Arabia', '4-7  nights') ==> ('Air',), Confidence = 0.95
+Rule: ('"Nigeria', 'Holiday"') ==> ('Air',), Confidence = 0.951
+Rule: ('"Other Middle East',) ==> ('Air',), Confidence = 0.952
+Rule: ('"Saudi Arabia',) ==> ('Air',), Confidence = 0.952
+Rule: ('VFR"', '"China') ==> ('Air',), Confidence = 0.952
+Rule: ('"Sweden', '4-7  nights') ==> ('Air',), Confidence = 0.953
+Rule: ('"Greece',) ==> ('Air',), Confidence = 0.954
+Rule: ('8-14 nights', '"China') ==> ('Air',), Confidence = 0.955
+Rule: ('1-3  nights', '"Norway') ==> ('Air',), Confidence = 0.957
+Rule: ('VFR"', '"United Arab Emirates') ==> ('Air',), Confidence = 0.957
+Rule: ('"Egypt',) ==> ('Air',), Confidence = 0.961
+Rule: ('"Finland', '4-7  nights') ==> ('Air',), Confidence = 0.964
+Rule: ('VFR"', '"Japan') ==> ('Air',), Confidence = 0.964
+Rule: ('1-3  nights', '"Greece') ==> ('Air',), Confidence = 0.965
+Rule: ('VFR"', '"Singapore') ==> ('Air',), Confidence = 0.966
+Rule: ('VFR"', '"Saudi Arabia') ==> ('Air',), Confidence = 0.966
+Rule: ('"Other Western Europe', '4-7  nights') ==> ('Air',), Confidence = 0.967
+Rule: ('Miscellaneous"', '8-14 nights') ==> ('Air',), Confidence = 0.967
+Rule: ('"Thailand',) ==> ('Air',), Confidence = 0.967
+Rule: ('"Other Southern Africa',) ==> ('Air',), Confidence = 0.968
+Rule: ('"Norway', '4-7  nights') ==> ('Air',), Confidence = 0.968
+Rule: ('"Japan', 'Business"') ==> ('Air',), Confidence = 0.968
+Rule: ('"Finland', '1-3  nights') ==> ('Air',), Confidence = 0.969
+Rule: ('"Other Africa', 'VFR"') ==> ('Air',), Confidence = 0.969
+Rule: ('"Finland',) ==> ('Air',), Confidence = 0.969
+Rule: ('VFR"', '"South Africa') ==> ('Air',), Confidence = 0.97
+Rule: ('"Nigeria',) ==> ('Air',), Confidence = 0.97
+Rule: ('"Norway',) ==> ('Air',), Confidence = 0.972
+Rule: ('"Iceland',) ==> ('Air',), Confidence = 0.974
+Rule: ('"Pakistan',) ==> ('Air',), Confidence = 0.979
+Rule: ('VFR"', '"Greece') ==> ('Air',), Confidence = 0.981
+Rule: ('"Other Africa', '8-14 nights') ==> ('Air',), Confidence = 0.981
+Rule: ('Business"', '"Hong Kong') ==> ('Air',), Confidence = 0.981
+Rule: ('VFR"', '"Other Asia') ==> ('Air',), Confidence = 0.982
+Rule: ('VFR"', '"Nigeria') ==> ('Air',), Confidence = 0.984
+Rule: ('"Oman',) ==> ('Air',), Confidence = 0.988
+Rule: ('"Bahrain',) ==> ('Air',), Confidence = 0.989
+Rule: ('"Kenya',) ==> ('Air',), Confidence = 0.992

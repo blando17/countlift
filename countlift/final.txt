@@ -1,0 +1,195 @@
+------------------------ PAIRS VIEW (BOTH DIRECTIONS SHOWN):
+Format: (A) <-> (B) | support(A∪B) | conf A⇒B | conf B⇒A | lift
+('"Kenya',) <-> ('Air',) | sup=0.009201 | conf A⇒B=0.99187 | conf B⇒A=0.011833 | lift=1.275577
+('"Pakistan',) <-> ('Air',) | sup=0.010559 | conf A⇒B=0.979021 | conf B⇒A=0.013579 | lift=1.259053
+('"Norway',) <-> ('Air',) | sup=0.013274 | conf A⇒B=0.972376 | conf B⇒A=0.017071 | lift=1.250507
+('"Nigeria',) <-> ('Air',) | sup=0.014782 | conf A⇒B=0.970297 | conf B⇒A=0.019011 | lift=1.247834
+('"Finland',) <-> ('Air',) | sup=0.011841 | conf A⇒B=0.969136 | conf B⇒A=0.015228 | lift=1.246341
+('Air',) <-> ('8-14 nights', 'Miscellaneous"') | sup=0.013425 | conf A⇒B=0.017265 | conf B⇒A=0.967391 | lift=1.244097
+('"Greece',) <-> ('Air',) | sup=0.010861 | conf A⇒B=0.953642 | conf B⇒A=0.013967 | lift=1.226416
+('"Saudi Arabia',) <-> ('Air',) | sup=0.015009 | conf A⇒B=0.952153 | conf B⇒A=0.019302 | lift=1.2245
+('"Other Middle East',) <-> ('Air',) | sup=0.011841 | conf A⇒B=0.951515 | conf B⇒A=0.015228 | lift=1.22368
+('"Other Western Europe',) <-> ('Air',) | sup=0.014028 | conf A⇒B=0.94898 | conf B⇒A=0.018041 | lift=1.220419
+('"Kuwait',) <-> ('Air',) | sup=0.012218 | conf A⇒B=0.947368 | conf B⇒A=0.015713 | lift=1.218347
+('"Sweden',) <-> ('Air',) | sup=0.014481 | conf A⇒B=0.941176 | conf B⇒A=0.018623 | lift=1.210384
+('"South Africa',) <-> ('Air',) | sup=0.015084 | conf A⇒B=0.938967 | conf B⇒A=0.019399 | lift=1.207543
+('"Other Asia',) <-> ('Air',) | sup=0.014782 | conf A⇒B=0.933333 | conf B⇒A=0.019011 | lift=1.200297
+('"Qatar',) <-> ('Air',) | sup=0.010408 | conf A⇒B=0.932432 | conf B⇒A=0.013385 | lift=1.199139
+('"Other Africa',) <-> ('Air',) | sup=0.014481 | conf A⇒B=0.932039 | conf B⇒A=0.018623 | lift=1.198633
+('Air',) <-> ('"Russia',) | sup=0.014028 | conf A⇒B=0.018041 | conf B⇒A=0.93 | lift=1.196011
+('"United Arab Emirates',) <-> ('Air',) | sup=0.017573 | conf A⇒B=0.920949 | conf B⇒A=0.022599 | lift=1.18437
+('Air',) <-> ('8-14 nights', 'Business"') | sup=0.035523 | conf A⇒B=0.045684 | conf B⇒A=0.919922 | lift=1.18305
+('"Turkey',) <-> ('Air',) | sup=0.010936 | conf A⇒B=0.917722 | conf B⇒A=0.014064 | lift=1.18022
+('Air',) <-> ('4-7  nights', 'Miscellaneous"') | sup=0.02338 | conf A⇒B=0.030068 | conf B⇒A=0.914454 | lift=1.176018
+('"Denmark',) <-> ('Air',) | sup=0.011841 | conf A⇒B=0.912791 | conf B⇒A=0.015228 | lift=1.173879
+('Study"',) <-> ('Air',) | sup=0.030545 | conf A⇒B=0.912162 | conf B⇒A=0.039282 | lift=1.173071
+('"Israel',) <-> ('Air',) | sup=0.013953 | conf A⇒B=0.91133 | conf B⇒A=0.017944 | lift=1.172
+('Air',) <-> ('15+  nights', 'Miscellaneous"') | sup=0.012671 | conf A⇒B=0.016295 | conf B⇒A=0.903226 | lift=1.161578
+('Air',) <-> ('15+  nights', 'Study"') | sup=0.01516 | conf A⇒B=0.019496 | conf B⇒A=0.901345 | lift=1.15916
+('"Hong Kong',) <-> ('Air',) | sup=0.016442 | conf A⇒B=0.897119 | conf B⇒A=0.021145 | lift=1.153725
+('"China',) <-> ('Air',) | sup=0.01795 | conf A⇒B=0.894737 | conf B⇒A=0.023084 | lift=1.150661
+('Air',) <-> ('"Singapore',) | sup=0.014707 | conf A⇒B=0.018914 | conf B⇒A=0.894495 | lift=1.150351
+('Air',) <-> ('15+  nights', 'Business"') | sup=0.020967 | conf A⇒B=0.026964 | conf B⇒A=0.888179 | lift=1.142227
+('Miscellaneous"',) <-> ('Air',) | sup=0.101968 | conf A⇒B=0.886557 | conf B⇒A=0.131135 | lift=1.140142
+('"Japan',) <-> ('Air',) | sup=0.01516 | conf A⇒B=0.881579 | conf B⇒A=0.019496 | lift=1.13374
+('"Austria',) <-> ('Air',) | sup=0.011539 | conf A⇒B=0.869318 | conf B⇒A=0.01484 | lift=1.117972
+('Air',) <-> ('15+  nights', 'VFR"') | sup=0.052417 | conf A⇒B=0.06741 | conf B⇒A=0.865504 | lift=1.113067
+('15+  nights',) <-> ('Air',) | sup=0.14262 | conf A⇒B=0.861503 | conf B⇒A=0.183414 | lift=1.107922
+('Air',) <-> ('1-3  nights', 'Miscellaneous"') | sup=0.052493 | conf A⇒B=0.067507 | conf B⇒A=0.852941 | lift=1.09691
+('"Malaysia',) <-> ('Air',) | sup=0.014028 | conf A⇒B=0.849315 | conf B⇒A=0.018041 | lift=1.092247
+('"Portugal',) <-> ('Air',) | sup=0.01252 | conf A⇒B=0.846939 | conf B⇒A=0.016101 | lift=1.089191
+('"Italy',) <-> ('Air',) | sup=0.017875 | conf A⇒B=0.840426 | conf B⇒A=0.022987 | lift=1.080815
+('"Other Central & South America',) <-> ('Air',) | sup=0.014405 | conf A⇒B=0.834061 | conf B⇒A=0.018526 | lift=1.07263
+('8-14 nights',) <-> ('Air',) | sup=0.172788 | conf A⇒B=0.832183 | conf B⇒A=0.222211 | lift=1.070215
+('"India',) <-> ('Air',) | sup=0.019232 | conf A⇒B=0.822581 | conf B⇒A=0.024733 | lift=1.057866
+('Air',) <-> ('15+  nights', 'Holiday"') | sup=0.041406 | conf A⇒B=0.053249 | conf B⇒A=0.819403 | lift=1.053779
+('Air',) <-> ('4-7  nights', 'Business"') | sup=0.061015 | conf A⇒B=0.078468 | conf B⇒A=0.816347 | lift=1.049849
+('Air',) <-> ('8-14 nights', 'VFR"') | sup=0.057093 | conf A⇒B=0.073424 | conf B⇒A=0.808761 | lift=1.040093
+('"Switzerland',) <-> ('Air',) | sup=0.01433 | conf A⇒B=0.805085 | conf B⇒A=0.018429 | lift=1.035366
+('VFR"',) <-> ('Air',) | sup=0.226488 | conf A⇒B=0.797186 | conf B⇒A=0.291271 | lift=1.025208
+('Business"',) <-> ('Air',) | sup=0.179802 | conf A⇒B=0.786799 | conf B⇒A=0.231232 | lift=1.011849
+('"Spain',) <-> ('Air',) | sup=0.018101 | conf A⇒B=0.779221 | conf B⇒A=0.023278 | lift=1.002104
+('Air',) <-> ('8-14 nights', 'Holiday"') | sup=0.060186 | conf A⇒B=0.077401 | conf B⇒A=0.777778 | lift=1.000248
+('"Mexico',) <-> ('Air',) | sup=0.010182 | conf A⇒B=0.775862 | conf B⇒A=0.013094 | lift=0.997784
+('Air',) <-> ('4-7  nights', 'VFR"') | sup=0.063655 | conf A⇒B=0.081862 | conf B⇒A=0.775023 | lift=0.996705
+('Air',) <-> ('"Other Eastern Europe',) | sup=0.014858 | conf A⇒B=0.019108 | conf B⇒A=0.772549 | lift=0.993524
+('"Czech Republic',) <-> ('Air',) | sup=0.010257 | conf A⇒B=0.768362 | conf B⇒A=0.013191 | lift=0.988138
+('4-7  nights',) <-> ('Air',) | sup=0.227242 | conf A⇒B=0.764527 | conf B⇒A=0.292241 | lift=0.983207
+('"South Korea',) <-> ('Air',) | sup=0.011539 | conf A⇒B=0.757426 | conf B⇒A=0.01484 | lift=0.974074
+('"Hungary',) <-> ('Air',) | sup=0.00905 | conf A⇒B=0.754717 | conf B⇒A=0.011639 | lift=0.970591
+('Air',) <-> ('1-3  nights', 'VFR"') | sup=0.053322 | conf A⇒B=0.068574 | conf B⇒A=0.752929 | lift=0.968291
+('Air',) <-> ('"Brazil',) | sup=0.015461 | conf A⇒B=0.019884 | conf B⇒A=0.748175 | lift=0.962178
+('"Canada',) <-> ('Air',) | sup=0.016819 | conf A⇒B=0.728758 | conf B⇒A=0.021629 | lift=0.937207
+('"New Zealand',) <-> ('Air',) | sup=0.01252 | conf A⇒B=0.72807 | conf B⇒A=0.016101 | lift=0.936322
+('"Argentina',) <-> ('Air',) | sup=0.009805 | conf A⇒B=0.722222 | conf B⇒A=0.012609 | lift=0.928802
+('1-3  nights',) <-> ('Air',) | sup=0.234935 | conf A⇒B=0.712815 | conf B⇒A=0.302134 | lift=0.916703
+('Air',) <-> ('Holiday"',) | sup=0.238781 | conf A⇒B=0.307081 | conf B⇒A=0.704652 | lift=0.906205
+('"Irish Republic',) <-> ('Air',) | sup=0.014556 | conf A⇒B=0.696751 | conf B⇒A=0.01872 | lift=0.896045
+('Air',) <-> ('1-3  nights', 'Business"') | sup=0.062297 | conf A⇒B=0.080116 | conf B⇒A=0.680395 | lift=0.875011
+('Air',) <-> ('4-7  nights', 'Holiday"') | sup=0.072781 | conf A⇒B=0.093598 | conf B⇒A=0.673883 | lift=0.866635
+('Air',) <-> ('"Romania',) | sup=0.012821 | conf A⇒B=0.016489 | conf B⇒A=0.639098 | lift=0.821901
+('Air',) <-> ('1-3  nights', 'Holiday"') | sup=0.064409 | conf A⇒B=0.082832 | conf B⇒A=0.625641 | lift=0.804595
+('"Poland',) <-> ('Air',) | sup=0.013576 | conf A⇒B=0.622837 | conf B⇒A=0.017459 | lift=0.800989
+('1-3  nights',) <-> ('Business"', 'Sea') | sup=0.015009 | conf A⇒B=0.045538 | conf B⇒A=0.612308 | lift=1.8578
+('"Australia',) <-> ('Air',) | sup=0.018478 | conf A⇒B=0.603448 | conf B⇒A=0.023763 | lift=0.776054
+('"USA',) <-> ('Air',) | sup=0.023908 | conf A⇒B=0.590317 | conf B⇒A=0.030747 | lift=0.759167
+('1-3  nights',) <-> ('Business"', 'Tunnel') | sup=0.014254 | conf A⇒B=0.043249 | conf B⇒A=0.588785 | lift=1.78643
+('Holiday"',) <-> ('4-7  nights', 'Tunnel') | sup=0.022023 | conf A⇒B=0.06499 | conf B⇒A=0.541744 | lift=1.598705
+('Miscellaneous"',) <-> ('1-3  nights',) | sup=0.061543 | conf A⇒B=0.535082 | conf B⇒A=0.186728 | lift=1.62349
+('"Belgium',) <-> ('1-3  nights',) | sup=0.012143 | conf A⇒B=0.531353 | conf B⇒A=0.036842 | lift=1.612176
+('1-3  nights',) <-> ('Air', 'Miscellaneous"') | sup=0.052493 | conf A⇒B=0.159268 | conf B⇒A=0.514793 | lift=1.561931
+('Holiday"',) <-> ('8-14 nights', 'Tunnel') | sup=0.010031 | conf A⇒B=0.029602 | conf B⇒A=0.503788 | lift=1.486696
+('"Germany',) <-> ('Air',) | sup=0.018025 | conf A⇒B=0.503158 | conf B⇒A=0.023181 | lift=0.647078
+('15+  nights',) <-> ('Study"',) | sup=0.016819 | conf A⇒B=0.101595 | conf B⇒A=0.502252 | lift=3.033878
+('15+  nights',) <-> ('Air', 'Study"') | sup=0.01516 | conf A⇒B=0.091572 | conf B⇒A=0.496296 | lift=2.997901
+('"Belgium',) <-> ('Tunnel',) | sup=0.01071 | conf A⇒B=0.468647 | conf B⇒A=0.086113 | lift=3.768216
+('Tunnel',) <-> ('Holiday"',) | sup=0.057772 | conf A⇒B=0.464524 | conf B⇒A=0.170487 | lift=1.370826
+('Miscellaneous"',) <-> ('1-3  nights', 'Air') | sup=0.052493 | conf A⇒B=0.456393 | conf B⇒A=0.223435 | lift=1.942639
+('Study"',) <-> ('15+  nights', 'Air') | sup=0.01516 | conf A⇒B=0.452703 | conf B⇒A=0.106293 | lift=3.174186
+('Holiday"',) <-> ('4-7  nights', 'Sea') | sup=0.013199 | conf A⇒B=0.038949 | conf B⇒A=0.449871 | lift=1.327586
+('"Netherlands',) <-> ('Air',) | sup=0.013953 | conf A⇒B=0.444712 | conf B⇒A=0.017944 | lift=0.571914
+('Holiday"',) <-> ('"Brazil',) | sup=0.009126 | conf A⇒B=0.026931 | conf B⇒A=0.441606 | lift=1.303194
+('"Netherlands',) <-> ('1-3  nights',) | sup=0.013651 | conf A⇒B=0.435096 | conf B⇒A=0.041419 | lift=1.320124
+('1-3  nights',) <-> ('Sea',) | sup=0.042613 | conf A⇒B=0.129291 | conf B⇒A=0.434615 | lift=1.318665
+('Holiday"',) <-> ('Sea',) | sup=0.042311 | conf A⇒B=0.124861 | conf B⇒A=0.431538 | lift=1.273485
+('"Australia',) <-> ('Holiday"',) | sup=0.012897 | conf A⇒B=0.421182 | conf B⇒A=0.038059 | lift=1.242924
+('Tunnel',) <-> ('1-3  nights',) | sup=0.05204 | conf A⇒B=0.418435 | conf B⇒A=0.157895 | lift=1.269573
+('Holiday"',) <-> ('1-3  nights', 'Tunnel') | sup=0.021721 | conf A⇒B=0.0641 | conf B⇒A=0.417391 | lift=1.231736
+('Business"',) <-> ('1-3  nights',) | sup=0.09156 | conf A⇒B=0.40066 | conf B⇒A=0.277803 | lift=1.215641
+('"Canada',) <-> ('Holiday"',) | sup=0.009201 | conf A⇒B=0.398693 | conf B⇒A=0.027153 | lift=1.176556
+('1-3  nights',) <-> ('Holiday"', 'Sea') | sup=0.016819 | conf A⇒B=0.05103 | conf B⇒A=0.397504 | lift=1.206067
+('Holiday"',) <-> ('1-3  nights', 'Sea') | sup=0.016819 | conf A⇒B=0.049633 | conf B⇒A=0.39469 | lift=1.164745
+('"France',) <-> ('Air',) | sup=0.016291 | conf A⇒B=0.389892 | conf B⇒A=0.020951 | lift=0.501414
+('4-7  nights',) <-> ('Holiday"', 'Tunnel') | sup=0.022023 | conf A⇒B=0.074093 | conf B⇒A=0.381201 | lift=1.282503
+('1-3  nights',) <-> ('Holiday"', 'Tunnel') | sup=0.021721 | conf A⇒B=0.065904 | conf B⇒A=0.375979 | lift=1.140757
+('8-14 nights',) <-> ('Holiday"',) | sup=0.077381 | conf A⇒B=0.372684 | conf B⇒A=0.228355 | lift=1.099805
+('VFR"',) <-> ('15+  nights', 'Air') | sup=0.052417 | conf A⇒B=0.184497 | conf B⇒A=0.36753 | lift=1.293625
+('15+  nights',) <-> ('VFR"',) | sup=0.060563 | conf A⇒B=0.365831 | conf B⇒A=0.213167 | lift=1.287645
+('4-7  nights',) <-> ('Holiday"',) | sup=0.108002 | conf A⇒B=0.36336 | conf B⇒A=0.318718 | lift=1.072287
+('"France',) <-> ('Tunnel',) | sup=0.014858 | conf A⇒B=0.355596 | conf B⇒A=0.119466 | lift=2.859213
+('Business"',) <-> ('1-3  nights', 'Sea') | sup=0.015009 | conf A⇒B=0.065677 | conf B⇒A=0.352212 | lift=1.541249
+('Holiday"',) <-> ('8-14 nights', 'Air') | sup=0.060186 | conf A⇒B=0.17761 | conf B⇒A=0.34832 | lift=1.027903
+('1-3  nights',) <-> ('Air', 'Business"') | sup=0.062297 | conf A⇒B=0.189016 | conf B⇒A=0.346477 | lift=1.051243
+('1-3  nights',) <-> ('"Germany',) | sup=0.012294 | conf A⇒B=0.0373 | conf B⇒A=0.343158 | lift=1.041174
+('"France',) <-> ('1-3  nights',) | sup=0.01433 | conf A⇒B=0.34296 | conf B⇒A=0.043478 | lift=1.040574
+('VFR"',) <-> ('8-14 nights',) | sup=0.070594 | conf A⇒B=0.248474 | conf B⇒A=0.339993 | lift=1.196699
+('4-7  nights',) <-> ('Air', 'Business"') | sup=0.061015 | conf A⇒B=0.205278 | conf B⇒A=0.339346 | lift=1.141686
+('"Netherlands',) <-> ('4-7  nights',) | sup=0.010483 | conf A⇒B=0.334135 | conf B⇒A=0.03527 | lift=1.124154
+('1-3  nights',) <-> ('Tunnel', 'VFR"') | sup=0.010861 | conf A⇒B=0.032952 | conf B⇒A=0.333333 | lift=1.011365
+('VFR"',) <-> ('8-14 nights', 'Air') | sup=0.057093 | conf A⇒B=0.200956 | conf B⇒A=0.330423 | lift=1.163017
+('4-7  nights',) <-> ('Business"',) | sup=0.074742 | conf A⇒B=0.251459 | conf B⇒A=0.327063 | lift=1.100361
+('4-7  nights',) <-> ('Tunnel',) | sup=0.040652 | conf A⇒B=0.136767 | conf B⇒A=0.326865 | lift=1.099695
+('VFR"',) <-> ('"France',) | sup=0.013576 | conf A⇒B=0.047783 | conf B⇒A=0.32491 | lift=1.14361
+('"Netherlands',) <-> ('Holiday"',) | sup=0.010106 | conf A⇒B=0.322115 | conf B⇒A=0.029824 | lift=0.950574
+('Holiday"',) <-> ('4-7  nights', 'Air') | sup=0.072781 | conf A⇒B=0.214779 | conf B⇒A=0.320279 | lift=0.945154
+('15+  nights',) <-> ('Air', 'VFR"') | sup=0.052417 | conf A⇒B=0.316629 | conf B⇒A=0.231435 | lift=1.397995
+('"Netherlands',) <-> ('VFR"',) | sup=0.009805 | conf A⇒B=0.3125 | conf B⇒A=0.03451 | lift=1.09993
+('1-3  nights',) <-> ('Holiday"',) | sup=0.102949 | conf A⇒B=0.312357 | conf B⇒A=0.303806 | lift=0.921776
+('4-7  nights',) <-> ('Holiday"', 'Sea') | sup=0.013199 | conf A⇒B=0.044405 | conf B⇒A=0.311943 | lift=1.049493
+('"Germany',) <-> ('Holiday"',) | sup=0.011162 | conf A⇒B=0.311579 | conf B⇒A=0.03294 | lift=0.91948
+('"USA',) <-> ('Holiday"',) | sup=0.012595 | conf A⇒B=0.310987 | conf B⇒A=0.037169 | lift=0.917733
+('4-7  nights',) <-> ('Tunnel', 'VFR"') | sup=0.010106 | conf A⇒B=0.034002 | conf B⇒A=0.310185 | lift=1.043579
+('4-7  nights',) <-> ('"Germany',) | sup=0.011087 | conf A⇒B=0.0373 | conf B⇒A=0.309474 | lift=1.041185
+('15+  nights',) <-> ('Holiday"',) | sup=0.050532 | conf A⇒B=0.305239 | conf B⇒A=0.149121 | lift=0.900771
+('4-7  nights',) <-> ('Air', 'Holiday"') | sup=0.072781 | conf A⇒B=0.244862 | conf B⇒A=0.304801 | lift=1.025465
+('4-7  nights',) <-> ('Sea',) | sup=0.029339 | conf A⇒B=0.098706 | conf B⇒A=0.299231 | lift=1.006724
+('VFR"',) <-> ('"Germany',) | sup=0.01071 | conf A⇒B=0.037696 | conf B⇒A=0.298947 | lift=1.052228
+('"Germany',) <-> ('Sea',) | sup=0.010634 | conf A⇒B=0.296842 | conf B⇒A=0.108462 | lift=3.027561
+('4-7  nights',) <-> ('"France',) | sup=0.012369 | conf A⇒B=0.041614 | conf B⇒A=0.296029 | lift=0.995952
+('Holiday"',) <-> ('15+  nights', 'Air') | sup=0.041406 | conf A⇒B=0.12219 | conf B⇒A=0.290323 | lift=0.856752
+('8-14 nights',) <-> ('Air', 'Holiday"') | sup=0.060186 | conf A⇒B=0.289866 | conf B⇒A=0.252053 | lift=1.213938
+('4-7  nights',) <-> ('VFR"',) | sup=0.082133 | conf A⇒B=0.276326 | conf B⇒A=0.289089 | lift=0.972605
+('"Netherlands',) <-> ('Sea',) | sup=0.00905 | conf A⇒B=0.288462 | conf B⇒A=0.092308 | lift=2.942086
+('"France',) <-> ('Holiday"',) | sup=0.011992 | conf A⇒B=0.287004 | conf B⇒A=0.035388 | lift=0.846958
+('"USA',) <-> ('1-3  nights',) | sup=0.011615 | conf A⇒B=0.286778 | conf B⇒A=0.03524 | lift=0.870113
+('4-7  nights',) <-> ('Air', 'VFR"') | sup=0.063655 | conf A⇒B=0.214159 | conf B⇒A=0.281052 | lift=0.945565
+('VFR"',) <-> ('4-7  nights', 'Air') | sup=0.063655 | conf A⇒B=0.224051 | conf B⇒A=0.280119 | lift=0.985958
+('8-14 nights',) <-> ('Air', 'VFR"') | sup=0.057093 | conf A⇒B=0.274973 | conf B⇒A=0.252081 | lift=1.214074
+('Holiday"',) <-> ('1-3  nights', 'Air') | sup=0.064409 | conf A⇒B=0.190073 | conf B⇒A=0.274157 | lift=0.809048
+('Business"',) <-> ('1-3  nights', 'Tunnel') | sup=0.014254 | conf A⇒B=0.062376 | conf B⇒A=0.273913 | lift=1.198618
+('Business"',) <-> ('1-3  nights', 'Air') | sup=0.062297 | conf A⇒B=0.272607 | conf B⇒A=0.265169 | lift=1.160353
+('"USA',) <-> ('Tunnel',) | sup=0.011011 | conf A⇒B=0.271881 | conf B⇒A=0.088539 | lift=2.186093
+('1-3  nights',) <-> ('Air', 'Holiday"') | sup=0.064409 | conf A⇒B=0.195423 | conf B⇒A=0.269741 | lift=0.81842
+('Business"',) <-> ('4-7  nights', 'Air') | sup=0.061015 | conf A⇒B=0.266997 | conf B⇒A=0.268503 | lift=1.174945
+('"USA',) <-> ('4-7  nights',) | sup=0.010861 | conf A⇒B=0.268156 | conf B⇒A=0.036539 | lift=0.902179
+('VFR"',) <-> ('Tunnel',) | sup=0.032582 | conf A⇒B=0.11468 | conf B⇒A=0.261977 | lift=0.9221
+('VFR"',) <-> ('Sea',) | sup=0.02504 | conf A⇒B=0.088134 | conf B⇒A=0.255385 | lift=0.898897
+('"France',) <-> ('Sea',) | sup=0.010634 | conf A⇒B=0.254513 | conf B⇒A=0.108462 | lift=2.595833
+('15+  nights',) <-> ('Air', 'Holiday"') | sup=0.041406 | conf A⇒B=0.250114 | conf B⇒A=0.173405 | lift=1.047461
+('Business"',) <-> ('Sea',) | sup=0.024512 | conf A⇒B=0.107261 | conf B⇒A=0.25 | lift=1.093977
+('VFR"',) <-> ('1-3  nights',) | sup=0.07082 | conf A⇒B=0.24927 | conf B⇒A=0.214874 | lift=0.756309
+('VFR"',) <-> ('4-7  nights', 'Tunnel') | sup=0.010106 | conf A⇒B=0.035572 | conf B⇒A=0.248609 | lift=0.875047
+('"USA',) <-> ('8-14 nights',) | sup=0.009729 | conf A⇒B=0.240223 | conf B⇒A=0.046858 | lift=1.156964
+('1-3  nights',) <-> ('Air', 'VFR"') | sup=0.053322 | conf A⇒B=0.161785 | conf B⇒A=0.235431 | lift=0.714321
+('4-7  nights',) <-> ('Air', 'Miscellaneous"') | sup=0.02338 | conf A⇒B=0.07866 | conf B⇒A=0.22929 | lift=0.771417
+('VFR"',) <-> ('1-3  nights', 'Air') | sup=0.053322 | conf A⇒B=0.187683 | conf B⇒A=0.226966 | lift=0.798871
+('Miscellaneous"',) <-> ('4-7  nights',) | sup=0.025568 | conf A⇒B=0.222295 | conf B⇒A=0.086019 | lift=0.747884
+('Tunnel',) <-> ('1-3  nights', 'Holiday"') | sup=0.021721 | conf A⇒B=0.174651 | conf B⇒A=0.210989 | lift=1.696485
+('VFR"',) <-> ('1-3  nights', 'Tunnel') | sup=0.010861 | conf A⇒B=0.038227 | conf B⇒A=0.208696 | lift=0.734562
+('Business"',) <-> ('8-14 nights', 'Air') | sup=0.035523 | conf A⇒B=0.155446 | conf B⇒A=0.205587 | lift=0.89963
+('Tunnel',) <-> ('4-7  nights', 'Holiday"') | sup=0.022023 | conf A⇒B=0.177077 | conf B⇒A=0.203911 | lift=1.63957
+('Miscellaneous"',) <-> ('4-7  nights', 'Air') | sup=0.02338 | conf A⇒B=0.203279 | conf B⇒A=0.102887 | lift=0.894548
+('8-14 nights',) <-> ('Air', 'Business"') | sup=0.035523 | conf A⇒B=0.171086 | conf B⇒A=0.197567 | lift=0.951523
+('Business"',) <-> ('Tunnel',) | sup=0.02421 | conf A⇒B=0.105941 | conf B⇒A=0.194663 | lift=0.851829
+('Business"',) <-> ('8-14 nights',) | sup=0.038615 | conf A⇒B=0.168977 | conf B⇒A=0.185979 | lift=0.813827
+('8-14 nights',) <-> ('Holiday"', 'Tunnel') | sup=0.010031 | conf A⇒B=0.048311 | conf B⇒A=0.173629 | lift=0.836233
+('Sea',) <-> ('1-3  nights', 'Holiday"') | sup=0.016819 | conf A⇒B=0.171538 | conf B⇒A=0.16337 | lift=1.666248
+('Sea',) <-> ('1-3  nights', 'Business"') | sup=0.015009 | conf A⇒B=0.153077 | conf B⇒A=0.163921 | lift=1.671867
+('Tunnel',) <-> ('8-14 nights',) | sup=0.019911 | conf A⇒B=0.160097 | conf B⇒A=0.095895 | lift=0.771059
+('Tunnel',) <-> ('1-3  nights', 'Business"') | sup=0.014254 | conf A⇒B=0.114615 | conf B⇒A=0.155684 | lift=1.251795
+('Tunnel',) <-> ('1-3  nights', 'VFR"') | sup=0.010861 | conf A⇒B=0.087326 | conf B⇒A=0.153355 | lift=1.233068
+('8-14 nights',) <-> ('Sea',) | sup=0.014933 | conf A⇒B=0.071922 | conf B⇒A=0.152308 | lift=0.733544
+('Business"',) <-> ('15+  nights', 'Air') | sup=0.020967 | conf A⇒B=0.091749 | conf B⇒A=0.147012 | lift=0.643312
+('15+  nights',) <-> ('Business"',) | sup=0.023607 | conf A⇒B=0.142597 | conf B⇒A=0.1033 | lift=0.62399
+('Sea',) <-> ('4-7  nights', 'Holiday"') | sup=0.013199 | conf A⇒B=0.134615 | conf B⇒A=0.122207 | lift=1.246414
+('8-14 nights',) <-> ('Air', 'Miscellaneous"') | sup=0.013425 | conf A⇒B=0.064657 | conf B⇒A=0.131657 | lift=0.634086
+('Tunnel',) <-> ('8-14 nights', 'Holiday"') | sup=0.010031 | conf A⇒B=0.080655 | conf B⇒A=0.12963 | lift=1.042304
+('15+  nights',) <-> ('Air', 'Business"') | sup=0.020967 | conf A⇒B=0.126651 | conf B⇒A=0.116611 | lift=0.704393
+('15+  nights',) <-> ('Air', 'Miscellaneous"') | sup=0.012671 | conf A⇒B=0.076538 | conf B⇒A=0.12426 | lift=0.7506
+('Tunnel',) <-> ('4-7  nights', 'VFR"') | sup=0.010106 | conf A⇒B=0.081261 | conf B⇒A=0.123049 | lift=0.989389
+('Miscellaneous"',) <-> ('15+  nights',) | sup=0.014028 | conf A⇒B=0.121967 | conf B⇒A=0.084738 | lift=0.736749
+('Miscellaneous"',) <-> ('8-14 nights',) | sup=0.013877 | conf A⇒B=0.120656 | conf B⇒A=0.066836 | lift=0.581102
+('Miscellaneous"',) <-> ('8-14 nights', 'Air') | sup=0.013425 | conf A⇒B=0.116721 | conf B⇒A=0.077695 | lift=0.675516
+('15+  nights',) <-> ('Sea',) | sup=0.011162 | conf A⇒B=0.067426 | conf B⇒A=0.113846 | lift=0.687693
+('Miscellaneous"',) <-> ('15+  nights', 'Air') | sup=0.012671 | conf A⇒B=0.110164 | conf B⇒A=0.088842 | lift=0.772429
+('15+  nights',) <-> ('Tunnel',) | sup=0.011766 | conf A⇒B=0.071071 | conf B⇒A=0.094603 | lift=0.571453

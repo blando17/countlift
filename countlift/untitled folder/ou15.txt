@@ -1,0 +1,111 @@
+
+------------------------ FREQUENT ITEMSETS:
+Item: ('Air', '8-14 nights', 'Holiday"'), Support = 0.06
+Item: ('15+  nights', 'VFR"'), Support = 0.061
+Item: ('Air', '4-7  nights', 'Business"'), Support = 0.061
+Item: ('1-3  nights', 'Miscellaneous"'), Support = 0.062
+Item: ('Air', 'Business"', '1-3  nights'), Support = 0.062
+Item: ('Air', '4-7  nights', 'VFR"'), Support = 0.064
+Item: ('Air', '1-3  nights', 'Holiday"'), Support = 0.064
+Item: ('8-14 nights', 'VFR"'), Support = 0.071
+Item: ('1-3  nights', 'VFR"'), Support = 0.071
+Item: ('Air', '4-7  nights', 'Holiday"'), Support = 0.073
+Item: ('4-7  nights', 'Business"'), Support = 0.075
+Item: ('8-14 nights', 'Holiday"'), Support = 0.077
+Item: ('4-7  nights', 'VFR"'), Support = 0.082
+Item: ('1-3  nights', 'Business"'), Support = 0.092
+Item: ('Sea',), Support = 0.098
+Item: ('Air', 'Miscellaneous"'), Support = 0.102
+Item: ('1-3  nights', 'Holiday"'), Support = 0.103
+Item: ('4-7  nights', 'Holiday"'), Support = 0.108
+Item: ('Miscellaneous"',), Support = 0.115
+Item: ('Tunnel',), Support = 0.124
+Item: ('Air', '15+  nights'), Support = 0.143
+Item: ('15+  nights',), Support = 0.166
+Item: ('Air', '8-14 nights'), Support = 0.173
+Item: ('Air', 'Business"'), Support = 0.18
+Item: ('8-14 nights',), Support = 0.208
+Item: ('Air', 'VFR"'), Support = 0.226
+Item: ('Air', '4-7  nights'), Support = 0.227
+Item: ('Business"',), Support = 0.229
+Item: ('Air', '1-3  nights'), Support = 0.235
+Item: ('Air', 'Holiday"'), Support = 0.239
+Item: ('VFR"',), Support = 0.284
+Item: ('4-7  nights',), Support = 0.297
+Item: ('1-3  nights',), Support = 0.33
+Item: ('Holiday"',), Support = 0.339
+Item: ('Air',), Support = 0.778
+
+------------------------ RULES:
+Rule: ('Air',) ==> ('8-14 nights', 'Holiday"'), Confidence = 0.077
+Rule: ('Air',) ==> ('4-7  nights', 'Business"'), Confidence = 0.078
+Rule: ('Air',) ==> ('1-3  nights', 'Business"'), Confidence = 0.08
+Rule: ('Air',) ==> ('4-7  nights', 'VFR"'), Confidence = 0.082
+Rule: ('Air',) ==> ('1-3  nights', 'Holiday"'), Confidence = 0.083
+Rule: ('Air',) ==> ('4-7  nights', 'Holiday"'), Confidence = 0.094
+Rule: ('Air',) ==> ('Miscellaneous"',), Confidence = 0.131
+Rule: ('Holiday"',) ==> ('Air', '8-14 nights'), Confidence = 0.178
+Rule: ('Air',) ==> ('15+  nights',), Confidence = 0.183
+Rule: ('1-3  nights',) ==> ('Miscellaneous"',), Confidence = 0.187
+Rule: ('1-3  nights',) ==> ('Air', 'Business"'), Confidence = 0.189
+Rule: ('Holiday"',) ==> ('Air', '1-3  nights'), Confidence = 0.19
+Rule: ('1-3  nights',) ==> ('Air', 'Holiday"'), Confidence = 0.195
+Rule: ('4-7  nights',) ==> ('Air', 'Business"'), Confidence = 0.205
+Rule: ('VFR"',) ==> ('15+  nights',), Confidence = 0.213
+Rule: ('4-7  nights',) ==> ('Air', 'VFR"'), Confidence = 0.214
+Rule: ('Holiday"',) ==> ('Air', '4-7  nights'), Confidence = 0.215
+Rule: ('1-3  nights',) ==> ('VFR"',), Confidence = 0.215
+Rule: ('Air',) ==> ('8-14 nights',), Confidence = 0.222
+Rule: ('VFR"',) ==> ('Air', '4-7  nights'), Confidence = 0.224
+Rule: ('Holiday"',) ==> ('8-14 nights',), Confidence = 0.228
+Rule: ('Air',) ==> ('Business"',), Confidence = 0.231
+Rule: ('4-7  nights',) ==> ('Air', 'Holiday"'), Confidence = 0.245
+Rule: ('VFR"',) ==> ('8-14 nights',), Confidence = 0.248
+Rule: ('VFR"',) ==> ('1-3  nights',), Confidence = 0.249
+Rule: ('4-7  nights',) ==> ('Business"',), Confidence = 0.251
+Rule: ('Air', 'Holiday"') ==> ('8-14 nights',), Confidence = 0.252
+Rule: ('Air', '1-3  nights') ==> ('Business"',), Confidence = 0.265
+Rule: ('Business"',) ==> ('Air', '4-7  nights'), Confidence = 0.267
+Rule: ('Air', '4-7  nights') ==> ('Business"',), Confidence = 0.269
+Rule: ('Air', 'Holiday"') ==> ('1-3  nights',), Confidence = 0.27
+Rule: ('Business"',) ==> ('Air', '1-3  nights'), Confidence = 0.273
+Rule: ('Air', '1-3  nights') ==> ('Holiday"',), Confidence = 0.274
+Rule: ('4-7  nights',) ==> ('VFR"',), Confidence = 0.276
+Rule: ('1-3  nights',) ==> ('Business"',), Confidence = 0.278
+Rule: ('Air', '4-7  nights') ==> ('VFR"',), Confidence = 0.28
+Rule: ('Air', 'VFR"') ==> ('4-7  nights',), Confidence = 0.281
+Rule: ('VFR"',) ==> ('4-7  nights',), Confidence = 0.289
+Rule: ('8-14 nights',) ==> ('Air', 'Holiday"'), Confidence = 0.29
+Rule: ('Air',) ==> ('VFR"',), Confidence = 0.291
+Rule: ('Air',) ==> ('4-7  nights',), Confidence = 0.292
+Rule: ('Air',) ==> ('1-3  nights',), Confidence = 0.302
+Rule: ('Holiday"',) ==> ('1-3  nights',), Confidence = 0.304
+Rule: ('Air', 'Holiday"') ==> ('4-7  nights',), Confidence = 0.305
+Rule: ('Air',) ==> ('Holiday"',), Confidence = 0.307
+Rule: ('1-3  nights',) ==> ('Holiday"',), Confidence = 0.312
+Rule: ('Holiday"',) ==> ('4-7  nights',), Confidence = 0.319
+Rule: ('Air', '4-7  nights') ==> ('Holiday"',), Confidence = 0.32
+Rule: ('Business"',) ==> ('4-7  nights',), Confidence = 0.327
+Rule: ('Air', 'Business"') ==> ('4-7  nights',), Confidence = 0.339
+Rule: ('8-14 nights',) ==> ('VFR"',), Confidence = 0.34
+Rule: ('Air', 'Business"') ==> ('1-3  nights',), Confidence = 0.346
+Rule: ('Air', '8-14 nights') ==> ('Holiday"',), Confidence = 0.348
+Rule: ('4-7  nights',) ==> ('Holiday"',), Confidence = 0.363
+Rule: ('15+  nights',) ==> ('VFR"',), Confidence = 0.366
+Rule: ('8-14 nights',) ==> ('Holiday"',), Confidence = 0.373
+Rule: ('Business"',) ==> ('1-3  nights',), Confidence = 0.401
+Rule: ('Miscellaneous"',) ==> ('1-3  nights',), Confidence = 0.535
+Rule: ('1-3  nights', 'Holiday"') ==> ('Air',), Confidence = 0.626
+Rule: ('4-7  nights', 'Holiday"') ==> ('Air',), Confidence = 0.674
+Rule: ('1-3  nights', 'Business"') ==> ('Air',), Confidence = 0.68
+Rule: ('Holiday"',) ==> ('Air',), Confidence = 0.705
+Rule: ('1-3  nights',) ==> ('Air',), Confidence = 0.713
+Rule: ('4-7  nights',) ==> ('Air',), Confidence = 0.765
+Rule: ('4-7  nights', 'VFR"') ==> ('Air',), Confidence = 0.775
+Rule: ('8-14 nights', 'Holiday"') ==> ('Air',), Confidence = 0.778
+Rule: ('Business"',) ==> ('Air',), Confidence = 0.787
+Rule: ('VFR"',) ==> ('Air',), Confidence = 0.797
+Rule: ('4-7  nights', 'Business"') ==> ('Air',), Confidence = 0.816
+Rule: ('8-14 nights',) ==> ('Air',), Confidence = 0.832
+Rule: ('15+  nights',) ==> ('Air',), Confidence = 0.862
+Rule: ('Miscellaneous"',) ==> ('Air',), Confidence = 0.887

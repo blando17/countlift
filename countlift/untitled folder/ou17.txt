@@ -1,0 +1,44 @@
+
+------------------------ FREQUENT ITEMSETS:
+Item: ('Miscellaneous"', 'Air'), Support = 0.102
+Item: ('1-3  nights', 'Holiday"'), Support = 0.103
+Item: ('Holiday"', '4-7  nights'), Support = 0.108
+Item: ('Miscellaneous"',), Support = 0.115
+Item: ('Tunnel',), Support = 0.124
+Item: ('Air', '15+  nights'), Support = 0.143
+Item: ('15+  nights',), Support = 0.166
+Item: ('Air', '8-14 nights'), Support = 0.173
+Item: ('Air', 'Business"'), Support = 0.18
+Item: ('8-14 nights',), Support = 0.208
+Item: ('Air', 'VFR"'), Support = 0.226
+Item: ('Air', '4-7  nights'), Support = 0.227
+Item: ('Business"',), Support = 0.229
+Item: ('1-3  nights', 'Air'), Support = 0.235
+Item: ('Air', 'Holiday"'), Support = 0.239
+Item: ('VFR"',), Support = 0.284
+Item: ('4-7  nights',), Support = 0.297
+Item: ('1-3  nights',), Support = 0.33
+Item: ('Holiday"',), Support = 0.339
+Item: ('Air',), Support = 0.778
+
+------------------------ RULES:
+Rule: ('Air',) ==> ('Miscellaneous"',), Confidence = 0.131
+Rule: ('Air',) ==> ('15+  nights',), Confidence = 0.183
+Rule: ('Air',) ==> ('8-14 nights',), Confidence = 0.222
+Rule: ('Air',) ==> ('Business"',), Confidence = 0.231
+Rule: ('Air',) ==> ('VFR"',), Confidence = 0.291
+Rule: ('Air',) ==> ('4-7  nights',), Confidence = 0.292
+Rule: ('Air',) ==> ('1-3  nights',), Confidence = 0.302
+Rule: ('Holiday"',) ==> ('1-3  nights',), Confidence = 0.304
+Rule: ('Air',) ==> ('Holiday"',), Confidence = 0.307
+Rule: ('1-3  nights',) ==> ('Holiday"',), Confidence = 0.312
+Rule: ('Holiday"',) ==> ('4-7  nights',), Confidence = 0.319
+Rule: ('4-7  nights',) ==> ('Holiday"',), Confidence = 0.363
+Rule: ('Holiday"',) ==> ('Air',), Confidence = 0.705
+Rule: ('1-3  nights',) ==> ('Air',), Confidence = 0.713
+Rule: ('4-7  nights',) ==> ('Air',), Confidence = 0.765
+Rule: ('Business"',) ==> ('Air',), Confidence = 0.787
+Rule: ('VFR"',) ==> ('Air',), Confidence = 0.797
+Rule: ('8-14 nights',) ==> ('Air',), Confidence = 0.832
+Rule: ('15+  nights',) ==> ('Air',), Confidence = 0.862
+Rule: ('Miscellaneous"',) ==> ('Air',), Confidence = 0.887

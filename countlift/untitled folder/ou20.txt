@@ -1,0 +1,5 @@
+
+------------------------ FREQUENT ITEMSETS:
+Item: ('Air',), Support = 0.778
+
+------------------------ RULES:
